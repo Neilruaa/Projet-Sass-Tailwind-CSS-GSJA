@@ -1,69 +1,380 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brutaliste — Bibliothèque de composants · Tailwind CSS</title>
-  <meta name="description" content="Documentation de la bibliothèque de composants Brutaliste, version Tailwind CSS.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="dist/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutaliste — Bibliothèque de composants · Tailwind CSS</title>
+    <meta name="description" content="Documentation de la bibliothèque de composants Brutaliste, version Tailwind CSS.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dist/style.css">
 </head>
+
 <body>
-  <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:border-2 focus:border-encre focus:bg-white focus:px-4 focus:py-2 focus:font-bold">Aller au contenu</a>
+    <a href="#contenu"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:border-2 focus:border-encre focus:bg-white focus:px-4 focus:py-2 focus:font-bold">Aller
+        au contenu</a>
 
-  <!-- Header -->
-  <header class="border-b-2 border-encre">
-    <div class="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
-      <div>
-        <p class="font-mono text-xs font-bold tracking-widest uppercase">Bibliothèque de composants · Version Tailwind CSS</p>
-        <h1 class="mt-2 text-5xl font-bold tracking-tight sm:text-7xl">Brutaliste</h1>
-        <p class="mt-3 max-w-xl text-lg">Contours épais, ombres franches, couleurs pleines. 8 composants, 4 couleurs, 3 tailles, 2 polices — sans une ligne de JavaScript.</p>
-        <a href="../sass/" class="mt-6 inline-flex border-2 border-encre bg-white px-4 py-2 font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none">Voir la version Sass →</a>
-      </div>
-      <div class="flex flex-wrap items-end gap-8">
-        <ul class="flex gap-3" aria-label="Couleurs">
-            <li class="text-center"><span class="block size-12 border-2 border-encre bg-bleu"></span><span class="mt-1 block font-mono text-xs">bleu</span></li>
-            <li class="text-center"><span class="block size-12 border-2 border-encre bg-vert"></span><span class="mt-1 block font-mono text-xs">vert</span></li>
-            <li class="text-center"><span class="block size-12 border-2 border-encre bg-orange"></span><span class="mt-1 block font-mono text-xs">orange</span></li>
-            <li class="text-center"><span class="block size-12 border-2 border-encre bg-rouge"></span><span class="mt-1 block font-mono text-xs">rouge</span></li>
-        </ul>
-        <div class="flex gap-6">
-          <p class="text-center"><span class="block font-grotesk text-4xl font-bold">Aa</span><span class="font-mono text-xs">Space Grotesk</span></p>
-          <p class="text-center"><span class="block font-mono text-4xl">Aa</span><span class="font-mono text-xs">Space Mono</span></p>
+    <!-- Header -->
+    <header class="border-b-2 border-encre">
+        <div
+            class="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
+            <div>
+                <p class="font-mono text-xs font-bold tracking-widest uppercase">Bibliothèque de composants · Version
+                    Tailwind CSS</p>
+                <h1 class="mt-2 text-5xl font-bold tracking-tight sm:text-7xl">Brutaliste</h1>
+                <p class="mt-3 max-w-xl text-lg">Contours épais, ombres franches, couleurs pleines. 8 composants, 4
+                    couleurs, 3 tailles, 2 polices — sans une ligne de JavaScript.</p>
+                <a href="../sass/"
+                    class="mt-6 inline-flex border-2 border-encre bg-white px-4 py-2 font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none">Voir
+                    la version Sass →</a>
+            </div>
+            <div class="flex flex-wrap items-end gap-8">
+                <ul class="flex gap-3" aria-label="Couleurs">
+                    <li class="text-center"><span class="block size-12 border-2 border-encre bg-bleu"></span><span
+                            class="mt-1 block font-mono text-xs">bleu</span></li>
+                    <li class="text-center"><span class="block size-12 border-2 border-encre bg-vert"></span><span
+                            class="mt-1 block font-mono text-xs">vert</span></li>
+                    <li class="text-center"><span class="block size-12 border-2 border-encre bg-orange"></span><span
+                            class="mt-1 block font-mono text-xs">orange</span></li>
+                    <li class="text-center"><span class="block size-12 border-2 border-encre bg-rouge"></span><span
+                            class="mt-1 block font-mono text-xs">rouge</span></li>
+                </ul>
+                <div class="flex gap-6">
+                    <p class="text-center"><span class="block font-grotesk text-4xl font-bold">Aa</span><span
+                            class="font-mono text-xs">Space Grotesk</span></p>
+                    <p class="text-center"><span class="block font-mono text-4xl">Aa</span><span
+                            class="font-mono text-xs">Space Mono</span></p>
+                </div>
+            </div>
         </div>
-      </div>
+    </header>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-10 lg:px-8">
+        <!-- Navigation -->
+        <nav aria-label="Composants"
+            class="sticky top-0 z-20 -mx-4 border-b-2 border-encre bg-creme px-4 py-3 sm:-mx-6 sm:px-6 lg:top-6 lg:mx-0 lg:self-start lg:border-b-0 lg:px-0 lg:py-10">
+            <p class="mb-3 hidden font-mono text-xs font-bold tracking-widest uppercase lg:block">Composants</p>
+            <ul class="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:gap-1 lg:overflow-visible">
+                <li><a href="#bouton"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Bouton</a>
+                </li>
+                <li><a href="#badge"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Badge</a>
+                </li>
+                <li><a href="#progression"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Barre
+                        de progression</a></li>
+                <li><a href="#notification"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Notification</a>
+                </li>
+                <li><a href="#chargement"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Chargement</a>
+                </li>
+                <li><a href="#infobulle"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Infobulle</a>
+                </li>
+                <li><a href="#champs"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champs
+                        de texte</a></li>
+                <li><a href="#cases"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Cases
+                        &amp; radios</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenu" class="flex min-w-0 flex-col gap-10 py-10">
+            <!-- Sections composants à ajouter ici -->
+            <!-- Bouton -->
+            <section id="bouton" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">01</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Bouton</h2>
+                <p class="mt-2 max-w-2xl text-base">Bouton d'action au contour épais et à l'ombre décalée. Au survol il
+                    se soulève, au clic il s'enfonce.</p>
+                <div class="mt-8">
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
+
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk">Scène
+                                A</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-vert text-white px-5 py-2.5 text-base font-grotesk">Scène
+                                B</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-orange text-white px-5 py-2.5 text-base font-grotesk">Scène
+                                C</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-rouge text-white px-5 py-2.5 text-base font-grotesk">Complet</button>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Scène A&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-vert text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Scène B&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-orange text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Scène C&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-rouge text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Complet&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h3>
+
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-3 py-1.5 text-sm font-grotesk">Petit</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk">Moyen</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-7 py-3.5 text-lg font-grotesk">Grand</button>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-3 py-1.5 text-sm font-grotesk&quot;&gt;Petit&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Moyen&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-7 py-3.5 text-lg font-grotesk&quot;&gt;Grand&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h3>
+
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk">Space
+                                Grotesk</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-mono">Space
+                                Mono</button>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk&quot;&gt;Space Grotesk&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-mono&quot;&gt;Space Mono&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">États</h3>
+                        <p class="mb-3 text-sm text-gris">Survolez, cliquez ou naviguez au clavier (Tab) pour voir les
+                            interactions.</p>
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-white text-encre px-5 py-2.5 text-base font-grotesk">Secondaire</button>
+                            <button type="button"
+                                class="inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk disabled:pointer-events-none disabled:opacity-50"
+                                disabled>Désactivé</button>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-white text-encre px-5 py-2.5 text-base font-grotesk&quot;&gt;Secondaire&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;inline-flex items-center justify-center border-2 border-encre font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-encre bg-bleu text-white px-5 py-2.5 text-base font-grotesk disabled:pointer-events-none disabled:opacity-50&quot; disabled&gt;Désactivé&lt;/button&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Badge -->
+            <section id="badge" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">02</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Badge</h2>
+                <p class="mt-2 max-w-2xl text-base">Étiquette courte pour signaler un statut ou une catégorie.</p>
+                <div class="mt-8">
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
+
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-grotesk">Vendredi</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-vert-pale text-encre px-2.5 py-1.5 text-sm font-grotesk">Samedi</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-orange-pale text-encre px-2.5 py-1.5 text-sm font-grotesk">Dernières
+                                places</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-rouge-pale text-encre px-2.5 py-1.5 text-sm font-grotesk">Complet</span>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;Vendredi&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-vert-pale text-encre px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;Samedi&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-orange-pale text-encre px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;Dernières places&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-rouge-pale text-encre px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;Complet&lt;/span&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h3>
+                        <p class="mb-3 text-sm text-gris">Variante pleine : remplacez <code
+                                class="font-mono">bg-bleu-pale text-encre</code> par <code
+                                class="font-mono">bg-bleu text-white</code>.</p>
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-1.5 py-1 text-xs font-grotesk">S</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-2.5 py-1.5 text-sm font-grotesk">M</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-3.5 py-2 text-base font-grotesk">L</span>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-1.5 py-1 text-xs font-grotesk&quot;&gt;S&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;M&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu text-white px-3.5 py-2 text-base font-grotesk&quot;&gt;L&lt;/span&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h3>
+
+                        <div
+                            class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-grotesk">Space
+                                Grotesk</span>
+                            <span
+                                class="inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-mono">Space
+                                Mono</span>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-grotesk&quot;&gt;Space Grotesk&lt;/span&gt;
+&lt;span class=&quot;inline-flex items-center border-2 border-encre font-bold leading-none bg-bleu-pale text-encre px-2.5 py-1.5 text-sm font-mono&quot;&gt;Space Mono&lt;/span&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================== BARRE DE PROGRESSION ===================== -->
+            <section id="progression" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">03</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Barre de progression</h2>
+                <p class="mt-2 max-w-2xl text-base">Indique l'avancement d'une tâche. La largeur du remplissage se règle
+                    avec <code class="font-mono">style="width: …%"</code> et <code
+                        class="font-mono">aria-valuenow</code>.</p>
+                <div class="mt-8">
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
+
+                        <div class="flex flex-col gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar" aria-valuenow="72"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="h-full bg-bleu transition-[width] duration-500" style="width: 72%"></div>
+                            </div>
+                            <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar"
+                                aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                <div class="h-full bg-vert transition-[width] duration-500" style="width: 100%"></div>
+                            </div>
+                            <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar" aria-valuenow="45"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="h-full bg-orange transition-[width] duration-500" style="width: 45%"></div>
+                            </div>
+                            <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar" aria-valuenow="18"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="h-full bg-rouge transition-[width] duration-500" style="width: 18%"></div>
+                            </div>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;72&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 72%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;100&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;h-full bg-vert transition-[width] duration-500&quot; style=&quot;width: 100%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;45&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;h-full bg-orange transition-[width] duration-500&quot; style=&quot;width: 45%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;18&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;h-full bg-rouge transition-[width] duration-500&quot; style=&quot;width: 18%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h3>
+
+                        <div
+                            class="flex flex-col gap-4 sm:flex-row sm:items-center border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <div class="w-full sm:w-1/3">
+                                <div class="h-2 w-full border-2 border-encre bg-encre" role="progressbar"
+                                    aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="h-full bg-bleu transition-[width] duration-500" style="width: 55%">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full sm:w-1/3">
+                                <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar"
+                                    aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="h-full bg-bleu transition-[width] duration-500" style="width: 70%">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full sm:w-1/3">
+                                <div class="h-6 w-full border-2 border-encre bg-encre" role="progressbar"
+                                    aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="h-full bg-bleu transition-[width] duration-500" style="width: 80%">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div class=&quot;w-full sm:w-1/3&quot;&gt;
+  &lt;div class=&quot;h-2 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;55&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 55%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;w-full sm:w-1/3&quot;&gt;
+  &lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;70&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 70%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;w-full sm:w-1/3&quot;&gt;
+  &lt;div class=&quot;h-6 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;80&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 80%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="mt-8 first:mt-0">
+                        <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h3>
+
+                        <div class="flex flex-col gap-6 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                            <div class="w-full font-grotesk">
+                                <div class="mb-1 flex justify-between text-sm font-bold">
+                                    <span>Téléchargement</span><span>60 %</span></div>
+                                <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar"
+                                    aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
+                                    aria-label="Téléchargement">
+                                    <div class="h-full bg-bleu transition-[width] duration-500" style="width: 60%">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full font-mono">
+                                <div class="mb-1 flex justify-between text-sm font-bold">
+                                    <span>Téléchargement</span><span>60 %</span></div>
+                                <div class="h-4 w-full border-2 border-encre bg-encre" role="progressbar"
+                                    aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
+                                    aria-label="Téléchargement">
+                                    <div class="h-full bg-bleu transition-[width] duration-500" style="width: 60%">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre
+                            class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div class=&quot;w-full font-grotesk&quot;&gt;
+  &lt;div class=&quot;mb-1 flex justify-between text-sm font-bold&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;w-full font-mono&quot;&gt;
+  &lt;div class=&quot;mb-1 flex justify-between text-sm font-bold&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;h-4 w-full border-2 border-encre bg-encre&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;h-full bg-bleu transition-[width] duration-500&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+        </main>
     </div>
-  </header>
 
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-10 lg:px-8">
-    <!-- Navigation -->
-    <nav aria-label="Composants" class="sticky top-0 z-20 -mx-4 border-b-2 border-encre bg-creme px-4 py-3 sm:-mx-6 sm:px-6 lg:top-6 lg:mx-0 lg:self-start lg:border-b-0 lg:px-0 lg:py-10">
-      <p class="mb-3 hidden font-mono text-xs font-bold tracking-widest uppercase lg:block">Composants</p>
-      <ul class="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:gap-1 lg:overflow-visible">
-            <li><a href="#bouton" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Bouton</a></li>
-            <li><a href="#badge" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Badge</a></li>
-            <li><a href="#progression" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Barre de progression</a></li>
-            <li><a href="#notification" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Notification</a></li>
-            <li><a href="#chargement" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Chargement</a></li>
-            <li><a href="#infobulle" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Infobulle</a></li>
-            <li><a href="#champs" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champs de texte</a></li>
-            <li><a href="#cases" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Cases &amp; radios</a></li>
-      </ul>
-    </nav>
-
-    <main id="contenu" class="flex min-w-0 flex-col gap-10 py-10">
-      <!-- Sections composants à ajouter ici -->
-    </main>
-  </div>
-
-  <!-- Footer -->
-  <footer class="border-t-2 border-encre">
-    <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 font-mono text-sm sm:flex-row sm:justify-between sm:px-6 lg:px-8">
-      <p>Brutaliste · Projet Sass &amp; Tailwind CSS · 2026</p>
-      <p>Équipe Tailwind : Giovanni NOM &amp; Joseph Baert</p>
-    </div>
-  </footer>
+    <!-- Footer -->
+    <footer class="border-t-2 border-encre">
+        <div
+            class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 font-mono text-sm sm:flex-row sm:justify-between sm:px-6 lg:px-8">
+            <p>Brutaliste · Projet Sass &amp; Tailwind CSS · 2026</p>
+            <p>Équipe Tailwind : Giovanni NOM &amp; Joseph Baert</p>
+        </div>
+    </footer>
 </body>
+
 </html>
