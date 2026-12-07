@@ -1,2 +1,50 @@
 @import "tailwindcss" source(none);
 @source "../index.html";
+
+@theme {
+  --color-*: initial;
+
+  --color-encre: #111111;
+  --color-white: #ffffff;
+  --color-creme: #fdf4de;
+  --color-gris: #6b6b6b;
+
+  --color-bleu: #1f45d6;
+  --color-vert: #0b7a4f;
+  --color-orange: #c2410c;
+  --color-rouge: #be123c;
+
+  --color-bleu-pale: #c8d6fd;
+  --color-vert-pale: #b9f0d6;
+  --color-orange-pale: #fdd5b3;
+  --color-rouge-pale: #fcc5d3;
+
+  --font-*: initial;
+  --font-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+
+  --shadow-*: initial;
+  --shadow-brut-sm: 2px 2px 0 0 var(--color-encre);
+  --shadow-brut: 4px 4px 0 0 var(--color-encre);
+  --shadow-brut-lg: 6px 6px 0 0 var(--color-encre);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-creme font-grotesk text-encre antialiased;
+  }
+
+  ::selection {
+    @apply bg-bleu text-white;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
