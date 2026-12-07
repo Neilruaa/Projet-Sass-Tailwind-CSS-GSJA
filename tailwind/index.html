@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brutaliste — Bibliothèque de composants · Tailwind CSS</title>
+  <meta name="description" content="Documentation de la bibliothèque de composants Brutaliste, version Tailwind CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist/style.css">
+</head>
+<body>
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:border-2 focus:border-encre focus:bg-white focus:px-4 focus:py-2 focus:font-bold">Aller au contenu</a>
+
+  <!-- Header -->
+  <header class="border-b-2 border-encre">
+    <div class="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8">
+      <div>
+        <p class="font-mono text-xs font-bold tracking-widest uppercase">Bibliothèque de composants · Version Tailwind CSS</p>
+        <h1 class="mt-2 text-5xl font-bold tracking-tight sm:text-7xl">Brutaliste</h1>
+        <p class="mt-3 max-w-xl text-lg">Contours épais, ombres franches, couleurs pleines. 8 composants, 4 couleurs, 3 tailles, 2 polices — sans une ligne de JavaScript.</p>
+        <a href="../sass/" class="mt-6 inline-flex border-2 border-encre bg-white px-4 py-2 font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none">Voir la version Sass →</a>
+      </div>
+      <div class="flex flex-wrap items-end gap-8">
+        <ul class="flex gap-3" aria-label="Couleurs">
+            <li class="text-center"><span class="block size-12 border-2 border-encre bg-bleu"></span><span class="mt-1 block font-mono text-xs">bleu</span></li>
+            <li class="text-center"><span class="block size-12 border-2 border-encre bg-vert"></span><span class="mt-1 block font-mono text-xs">vert</span></li>
+            <li class="text-center"><span class="block size-12 border-2 border-encre bg-orange"></span><span class="mt-1 block font-mono text-xs">orange</span></li>
+            <li class="text-center"><span class="block size-12 border-2 border-encre bg-rouge"></span><span class="mt-1 block font-mono text-xs">rouge</span></li>
+        </ul>
+        <div class="flex gap-6">
+          <p class="text-center"><span class="block font-grotesk text-4xl font-bold">Aa</span><span class="font-mono text-xs">Space Grotesk</span></p>
+          <p class="text-center"><span class="block font-mono text-4xl">Aa</span><span class="font-mono text-xs">Space Mono</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-10 lg:px-8">
+    <!-- Navigation -->
+    <nav aria-label="Composants" class="sticky top-0 z-20 -mx-4 border-b-2 border-encre bg-creme px-4 py-3 sm:-mx-6 sm:px-6 lg:top-6 lg:mx-0 lg:self-start lg:border-b-0 lg:px-0 lg:py-10">
+      <p class="mb-3 hidden font-mono text-xs font-bold tracking-widest uppercase lg:block">Composants</p>
+      <ul class="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:gap-1 lg:overflow-visible">
+            <li><a href="#bouton" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Bouton</a></li>
+            <li><a href="#badge" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Badge</a></li>
+            <li><a href="#progression" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Barre de progression</a></li>
+            <li><a href="#notification" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Notification</a></li>
+            <li><a href="#chargement" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Chargement</a></li>
+            <li><a href="#infobulle" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Infobulle</a></li>
+            <li><a href="#champs" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champs de texte</a></li>
+            <li><a href="#cases" class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Cases &amp; radios</a></li>
+      </ul>
+    </nav>
+
+    <main id="contenu" class="flex min-w-0 flex-col gap-10 py-10">
+      <!-- Sections composants à ajouter ici -->
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t-2 border-encre">
+    <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 font-mono text-sm sm:flex-row sm:justify-between sm:px-6 lg:px-8">
+      <p>Brutaliste · Projet Sass &amp; Tailwind CSS · 2026</p>
+      <p>Équipe Tailwind : Giovanni NOM &amp; Joseph Baert</p>
+    </div>
+  </footer>
+</body>
+</html>
