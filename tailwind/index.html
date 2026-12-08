@@ -26,9 +26,8 @@
             <div>
                 <p class="font-mono text-xs font-bold tracking-widest uppercase">Bibliothèque de composants · Version
                     Tailwind CSS</p>
-                <h1 class="mt-2 text-5xl font-bold tracking-tight sm:text-7xl">Brutaliste</h1>
-                <p class="mt-3 max-w-xl text-lg">Contours épais, ombres franches, couleurs pleines. 8 composants, 4
-                    couleurs, 3 tailles, 2 polices — sans une ligne de JavaScript.</p>
+                <h1 class="mt-2 text-5xl font-bold tracking-tight sm:text-7xl">Bruta UI</h1>
+                <p class="mt-3 max-w-xl text-lg"> La bibliothèque UI qui va...</p>
                 <a href="../sass/"
                     class="mt-6 inline-flex border-2 border-encre bg-white px-4 py-2 font-bold shadow-brut transition duration-100 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brut-lg active:translate-x-1 active:translate-y-1 active:shadow-none">Voir
                     la version Sass →</a>
@@ -552,7 +551,7 @@
             <section id="infobulle" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
                 <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">06</p>
                 <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Infobulle</h2>
-                <p class="mt-2 max-w-2xl text-base">Petit texte d'aide affiché au survol ou au focus clavier, sans JavaScript, grâce aux variantes <code class="font-mono">group-hover</code> et <code class="font-mono">group-focus-within</code>.</p>
+                <p class="mt-2 max-w-2xl text-base">Petit texte d'aide affiché au survol ou au focus clavier <code class="font-mono">group-hover</code> et <code class="font-mono">group-focus-within</code>.</p>
                 <div class="mt-8">
                 <div class="mt-8 first:mt-0">
                   <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
@@ -843,6 +842,194 @@
           &lt;label for=&quot;msg-mono&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Space Mono&lt;/label&gt;
           &lt;textarea id=&quot;msg-mono&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono min-h-24 resize-y&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
         &lt;/div&gt;</code></pre>
+                </div>
+                </div>
+              </section>
+
+              <section id="cases" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">08</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Case à cocher & bouton radio</h2>
+                <p class="mt-2 max-w-2xl text-base">Contrôles dessinés en CSS (<code class="font-mono">appearance-none</code>) pour un rendu identique sur tous les navigateurs. Cliquez pour les tester.</p>
+                <div class="mt-8">
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — couleurs</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène A
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-vert checked:bg-vert checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène B
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-orange checked:bg-orange checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène C
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-rouge checked:bg-rouge checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Complet
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène A
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-vert checked:bg-vert checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène B
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-orange checked:bg-orange checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène C
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-rouge checked:bg-rouge checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Complet
+        &lt;/label&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — tailles</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk">
+                      <input type="checkbox" checked class="grid size-4 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Petit
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Moyen
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-lg font-grotesk">
+                      <input type="checkbox" checked class="grid size-6 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-3.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Grand
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-4 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Petit
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Moyen
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-lg font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-6 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-3.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Grand
+        &lt;/label&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — polices</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Space Grotesk
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-mono">
+                      <input type="checkbox" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Space Mono
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Space Grotesk
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-mono&quot;&gt;
+          &lt;input type=&quot;checkbox&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center border-2 border-encre bg-white before:size-2.5 before:scale-0 before:bg-white before:[clip-path:polygon(14%_44%,0_65%,50%_100%,100%_16%,80%_0%,43%_62%)] before:transition-transform checked:border-bleu checked:bg-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Space Mono
+        &lt;/label&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — couleurs</h3>
+                  <p class="mb-3 text-sm text-gris">Chaque radio a son propre groupe ici pour montrer les 4 couleurs cochées.</p>
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-bleu" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène A
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-vert" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-vert before:transition-transform checked:border-vert checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène B
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-orange" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-orange before:transition-transform checked:border-orange checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Scène C
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-rouge" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-rouge before:transition-transform checked:border-rouge checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Complet
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-bleu&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène A
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-vert&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-vert before:transition-transform checked:border-vert checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène B
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-orange&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-orange before:transition-transform checked:border-orange checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Scène C
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-rouge&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-rouge before:transition-transform checked:border-rouge checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Complet
+        &lt;/label&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — tailles</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk">
+                      <input type="radio" name="radio-taille" class="grid size-4 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Petit
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-taille" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Moyen
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-lg font-grotesk">
+                      <input type="radio" name="radio-taille" class="grid size-6 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-3.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Grand
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-taille&quot; class=&quot;grid size-4 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Petit
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-taille&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Moyen
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-lg font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-taille&quot; class=&quot;grid size-6 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-3.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Grand
+        &lt;/label&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — polices</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
+                      <input type="radio" name="radio-police" checked class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Space Grotesk
+                    </label>
+                    <label class="inline-flex cursor-pointer items-center gap-2 text-base font-mono">
+                      <input type="radio" name="radio-police" class="grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">
+                      Space Mono
+                    </label>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-grotesk&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-police&quot; checked class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Space Grotesk
+        &lt;/label&gt;
+        &lt;label class=&quot;inline-flex cursor-pointer items-center gap-2 text-base font-mono&quot;&gt;
+          &lt;input type=&quot;radio&quot; name=&quot;radio-police&quot; class=&quot;grid size-5 shrink-0 cursor-pointer appearance-none place-content-center rounded-full border-2 border-encre bg-white before:size-2.5 before:scale-0 before:rounded-full before:bg-bleu before:transition-transform checked:border-bleu checked:before:scale-100 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;
+          Space Mono
+        &lt;/label&gt;</code></pre>
                 </div>
                 </div>
               </section>
