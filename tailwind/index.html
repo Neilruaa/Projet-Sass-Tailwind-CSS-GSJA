@@ -471,9 +471,9 @@
                 <p class="mt-2 max-w-2xl text-base">Anneau animé en CSS pur (<code class="font-mono">animate-spin</code>). L'animation ralentit si l'utilisateur a demandé moins de mouvement.</p>
                 <div class="mt-8">
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
+                    <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
                   
-                  <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <span role="status" class="inline-block size-8 border-4 animate-spin rounded-full border-encre border-t-bleu motion-reduce:animate-[spin_2s_linear_infinite]">
                       <span class="sr-only">Chargement…</span>
                     </span>
@@ -547,7 +547,105 @@
         &lt;/span&gt;</code></pre>
                 </div>
                 </div>
-              </section>
+            </section>
+
+            <section id="infobulle" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">06</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Infobulle</h2>
+                <p class="mt-2 max-w-2xl text-base">Petit texte d'aide affiché au survol ou au focus clavier, sans JavaScript, grâce aux variantes <code class="font-mono">group-hover</code> et <code class="font-mono">group-focus-within</code>.</p>
+                <div class="mt-8">
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h3>
+                  <p class="mb-3 text-sm text-gris">Survolez ou tabulez sur chaque bouton.</p>
+                  <div class="flex flex-wrap items-center gap-4 pt-14 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-bleu" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Scène A</button>
+                      <span role="tooltip" id="tip-bleu" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-bleu text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Infobulle Scène A</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-vert" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Scène B</button>
+                      <span role="tooltip" id="tip-vert" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-vert text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Infobulle Scène B</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-orange" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Scène C</button>
+                      <span role="tooltip" id="tip-orange" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-orange text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Infobulle Scène C</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-rouge" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Complet</button>
+                      <span role="tooltip" id="tip-rouge" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-rouge text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Infobulle Complet</span>
+                    </span>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-bleu&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Scène A&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-bleu&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-bleu text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Infobulle Scène A&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-vert&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Scène B&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-vert&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-vert text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Infobulle Scène B&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-orange&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Scène C&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-orange&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-orange text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Infobulle Scène C&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-rouge&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Complet&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-rouge&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-rouge text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Infobulle Complet&lt;/span&gt;
+        &lt;/span&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 pt-14 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-sm" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Petit</button>
+                      <span role="tooltip" id="tip-sm" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-2 py-1 text-xs font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Survolez pour plus d'infos</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-md" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Moyen</button>
+                      <span role="tooltip" id="tip-md" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Survolez pour plus d'infos</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-lg" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Grand</button>
+                      <span role="tooltip" id="tip-lg" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-4 py-2 text-base font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Survolez pour plus d'infos</span>
+                    </span>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-sm&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Petit&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-sm&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-2 py-1 text-xs font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Survolez pour plus d&#x27;infos&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-md&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Moyen&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-md&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Survolez pour plus d&#x27;infos&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-lg&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Grand&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-lg&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-4 py-2 text-base font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Survolez pour plus d&#x27;infos&lt;/span&gt;
+        &lt;/span&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h3>
+                  
+                  <div class="flex flex-wrap items-center gap-4 pt-14 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-grotesk" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Grotesk</button>
+                      <span role="tooltip" id="tip-grotesk" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Space Grotesk</span>
+                    </span>
+                    <span class="group relative inline-block">
+                      <button type="button" aria-describedby="tip-mono" class="border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre">Mono</button>
+                      <span role="tooltip" id="tip-mono" class="pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-mono group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">Space Mono</span>
+                    </span>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-grotesk&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Grotesk&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-grotesk&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-grotesk group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Space Grotesk&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;span class=&quot;group relative inline-block&quot;&gt;
+          &lt;button type=&quot;button&quot; aria-describedby=&quot;tip-mono&quot; class=&quot;border-2 border-encre bg-white px-3 py-1.5 font-grotesk text-sm font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-encre&quot;&gt;Mono&lt;/button&gt;
+          &lt;span role=&quot;tooltip&quot; id=&quot;tip-mono&quot; class=&quot;pointer-events-none invisible absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 translate-y-1 border-2 border-encre whitespace-nowrap opacity-0 shadow-brut-sm transition bg-encre text-white px-3 py-1.5 text-sm font-mono group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100&quot;&gt;Space Mono&lt;/span&gt;
+        &lt;/span&gt;</code></pre>
+                </div>
+                </div>
+            </section>
         </main>
     </div>
 
