@@ -77,12 +77,20 @@
                 <li><a href="#infobulle"
                         class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Infobulle</a>
                 </li>
-                <li><a href="#champs"
-                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champs
-                        de texte</a></li>
-                <li><a href="#cases"
-                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Cases
-                        &amp; radios</a></li>
+                <li class="flex shrink-0 gap-2 lg:flex-col lg:gap-1">
+                    <a href="#champs"
+                        class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champ de formulaire</a>
+                    <ul class="flex gap-2 lg:ml-6 lg:list-[circle] lg:flex-col lg:gap-1">
+                        <li><a href="#champ-texte"
+                                class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Champ de texte</a></li>
+                        <li><a href="#zone-texte"
+                                class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Zone de texte</a></li>
+                        <li><a href="#case-cocher"
+                                class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Case à cocher</a></li>
+                        <li><a href="#bouton-radio"
+                                class="block shrink-0 border-2 border-encre bg-white px-3 py-1.5 text-sm font-bold whitespace-nowrap hover:bg-encre hover:text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-bleu lg:border-transparent lg:bg-transparent lg:px-2 lg:hover:border-encre">Bouton radio</a></li>
+                    </ul>
+                </li>
             </ul>
         </nav>
 
@@ -648,11 +656,13 @@
 
             <section id="champs" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
                 <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">07</p>
-                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Champ de texte & zone de texte</h2>
-                <p class="mt-2 max-w-2xl text-base">Champs de saisie à une ou plusieurs lignes. La couleur indique l'état : bleu au focus, vert valide, orange avertissement, rouge erreur.</p>
-                <div class="mt-8">
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Champ de formulaire</h2>
+                <div id="champ-texte" class="mt-10 scroll-mt-20 lg:scroll-mt-6">
+                  <h3 class="border-b-2 border-encre pb-2 text-2xl font-bold tracking-tight">Champ de texte</h3>
+                  <p class="mt-2 max-w-2xl text-base">Champs de saisie à une ou plusieurs lignes. La couleur indique l'état : bleu au focus, vert valide, orange avertissement, rouge erreur.</p>
+                  <div class="mt-6">
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — couleurs</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h4>
                   <p class="mb-3 text-sm text-gris">Cliquez dans le premier champ pour voir l'état focus.</p>
                   <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -696,7 +706,7 @@
         &lt;/div&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — tailles</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h4>
                   
                   <div class="grid gap-6 sm:grid-cols-3 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -726,7 +736,7 @@
         &lt;/div&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — polices</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h4>
                   
                   <div class="grid gap-6 sm:grid-cols-2 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -747,8 +757,13 @@
           &lt;input id=&quot;pol-mono&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono&quot; placeholder=&quot;Camille Martin&quot;&gt;
         &lt;/div&gt;</code></pre>
                 </div>
+                  </div>
+                </div>
+                <div id="zone-texte" class="mt-10 scroll-mt-20 lg:scroll-mt-6">
+                  <h3 class="border-b-2 border-encre pb-2 text-2xl font-bold tracking-tight">Zone de texte</h3>
+                  <div class="mt-6">
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — couleurs</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h4>
                   
                   <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -792,7 +807,7 @@
         &lt;/div&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — tailles</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h4>
                   
                   <div class="grid gap-6 sm:grid-cols-3 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -822,7 +837,7 @@
         &lt;/div&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — polices</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h4>
                   
                   <div class="grid gap-6 sm:grid-cols-2 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <div>
@@ -843,16 +858,14 @@
           &lt;textarea id=&quot;msg-mono&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono min-h-24 resize-y&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
         &lt;/div&gt;</code></pre>
                 </div>
+                  </div>
                 </div>
-              </section>
-
-              <section id="cases" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
-                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">08</p>
-                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Case à cocher & bouton radio</h2>
-                <p class="mt-2 max-w-2xl text-base">Contrôles dessinés en CSS (<code class="font-mono">appearance-none</code>) pour un rendu identique sur tous les navigateurs. Cliquez pour les tester.</p>
-                <div class="mt-8">
+                <div id="case-cocher" class="mt-10 scroll-mt-20 lg:scroll-mt-6">
+                  <h3 class="border-b-2 border-encre pb-2 text-2xl font-bold tracking-tight">Case à cocher</h3>
+                  <p class="mt-2 max-w-2xl text-base">Contrôles dessinés en CSS (<code class="font-mono">appearance-none</code>) pour un rendu identique sur tous les navigateurs. Cliquez pour les tester.</p>
+                  <div class="mt-6">
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — couleurs</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h4>
                   
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
@@ -890,7 +903,7 @@
         &lt;/label&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — tailles</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h4>
                   
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk">
@@ -920,7 +933,7 @@
         &lt;/label&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Case à cocher — polices</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h4>
                   
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
@@ -941,8 +954,13 @@
           Space Mono
         &lt;/label&gt;</code></pre>
                 </div>
+                  </div>
+                </div>
+                <div id="bouton-radio" class="mt-10 scroll-mt-20 lg:scroll-mt-6">
+                  <h3 class="border-b-2 border-encre pb-2 text-2xl font-bold tracking-tight">Bouton radio</h3>
+                  <div class="mt-6">
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — couleurs</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Couleurs</h4>
                   <p class="mb-3 text-sm text-gris">Chaque radio a son propre groupe ici pour montrer les 4 couleurs cochées.</p>
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
@@ -980,7 +998,7 @@
         &lt;/label&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — tailles</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Tailles</h4>
                   
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-sm font-grotesk">
@@ -1010,7 +1028,7 @@
         &lt;/label&gt;</code></pre>
                 </div>
                 <div class="mt-8 first:mt-0">
-                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Bouton radio — polices</h3>
+                  <h4 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Polices</h4>
                   
                   <div class="flex flex-wrap items-center gap-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
                     <label class="inline-flex cursor-pointer items-center gap-2 text-base font-grotesk">
@@ -1031,8 +1049,9 @@
           Space Mono
         &lt;/label&gt;</code></pre>
                 </div>
+                  </div>
                 </div>
-              </section>
+            </section>
         </main>
     </div>
 
