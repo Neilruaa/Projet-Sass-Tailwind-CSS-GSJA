@@ -646,6 +646,206 @@
                 </div>
                 </div>
             </section>
+
+            <section id="champs" class="scroll-mt-6 border-2 border-encre bg-white p-5 shadow-brut sm:p-8">
+                <p class="font-mono text-xs font-bold tracking-widest text-gris uppercase">07</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Champ de texte & zone de texte</h2>
+                <p class="mt-2 max-w-2xl text-base">Champs de saisie à une ou plusieurs lignes. La couleur indique l'état : bleu au focus, vert valide, orange avertissement, rouge erreur.</p>
+                <div class="mt-8">
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — couleurs</h3>
+                  <p class="mb-3 text-sm text-gris">Cliquez dans le premier champ pour voir l'état focus.</p>
+                  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="nom" class="mb-1 block font-grotesk text-sm font-bold">Nom</label>
+                      <input id="nom" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk" placeholder="Camille Martin">
+                    </div>
+                    <div>
+                      <label for="email-ok" class="mb-1 block font-grotesk text-sm font-bold">E-mail</label>
+                      <input id="email-ok" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-vert focus:outline-vert/30 px-3 py-2 text-base font-grotesk" value="camille@exemple.fr" aria-describedby="email-ok-aide">
+                      <p id="email-ok-aide" class="mt-1 font-grotesk text-sm text-vert">Adresse valide.</p>
+                    </div>
+                    <div>
+                      <label for="email-warn" class="mb-1 block font-grotesk text-sm font-bold">E-mail</label>
+                      <input id="email-warn" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-orange focus:outline-orange/30 px-3 py-2 text-base font-grotesk" value="camille@exemple.fe" aria-describedby="email-warn-aide">
+                      <p id="email-warn-aide" class="mt-1 font-grotesk text-sm text-orange">Vérifiez l'orthographe.</p>
+                    </div>
+                    <div>
+                      <label for="email-err" class="mb-1 block font-grotesk text-sm font-bold">E-mail</label>
+                      <input id="email-err" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-rouge focus:outline-rouge/30 px-3 py-2 text-base font-grotesk" value="camille@" aria-describedby="email-err-aide" aria-invalid="true">
+                      <p id="email-err-aide" class="mt-1 font-grotesk text-sm text-rouge">Adresse incomplète.</p>
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;nom&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Nom&lt;/label&gt;
+          &lt;input id=&quot;nom&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk&quot; placeholder=&quot;Camille Martin&quot;&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;email-ok&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;E-mail&lt;/label&gt;
+          &lt;input id=&quot;email-ok&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-vert focus:outline-vert/30 px-3 py-2 text-base font-grotesk&quot; value=&quot;camille@exemple.fr&quot; aria-describedby=&quot;email-ok-aide&quot;&gt;
+          &lt;p id=&quot;email-ok-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-vert&quot;&gt;Adresse valide.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;email-warn&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;E-mail&lt;/label&gt;
+          &lt;input id=&quot;email-warn&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-orange focus:outline-orange/30 px-3 py-2 text-base font-grotesk&quot; value=&quot;camille@exemple.fe&quot; aria-describedby=&quot;email-warn-aide&quot;&gt;
+          &lt;p id=&quot;email-warn-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-orange&quot;&gt;Vérifiez l&#x27;orthographe.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;email-err&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;E-mail&lt;/label&gt;
+          &lt;input id=&quot;email-err&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-rouge focus:outline-rouge/30 px-3 py-2 text-base font-grotesk&quot; value=&quot;camille@&quot; aria-describedby=&quot;email-err-aide&quot; aria-invalid=&quot;true&quot;&gt;
+          &lt;p id=&quot;email-err-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-rouge&quot;&gt;Adresse incomplète.&lt;/p&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — tailles</h3>
+                  
+                  <div class="grid gap-6 sm:grid-cols-3 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="taille-sm" class="mb-1 block font-grotesk text-sm font-bold">Petit</label>
+                      <input id="taille-sm" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-2 py-1 text-sm font-grotesk" placeholder="Petit">
+                    </div>
+                    <div>
+                      <label for="taille-md" class="mb-1 block font-grotesk text-sm font-bold">Moyen</label>
+                      <input id="taille-md" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk" placeholder="Moyen">
+                    </div>
+                    <div>
+                      <label for="taille-lg" class="mb-1 block font-grotesk text-sm font-bold">Grand</label>
+                      <input id="taille-lg" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-4 py-3 text-lg font-grotesk" placeholder="Grand">
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;taille-sm&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Petit&lt;/label&gt;
+          &lt;input id=&quot;taille-sm&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-2 py-1 text-sm font-grotesk&quot; placeholder=&quot;Petit&quot;&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;taille-md&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Moyen&lt;/label&gt;
+          &lt;input id=&quot;taille-md&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk&quot; placeholder=&quot;Moyen&quot;&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;taille-lg&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Grand&lt;/label&gt;
+          &lt;input id=&quot;taille-lg&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-4 py-3 text-lg font-grotesk&quot; placeholder=&quot;Grand&quot;&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Champ de texte — polices</h3>
+                  
+                  <div class="grid gap-6 sm:grid-cols-2 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="pol-grotesk" class="mb-1 block font-grotesk text-sm font-bold">Space Grotesk</label>
+                      <input id="pol-grotesk" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk" placeholder="Camille Martin">
+                    </div>
+                    <div>
+                      <label for="pol-mono" class="mb-1 block font-grotesk text-sm font-bold">Space Mono</label>
+                      <input id="pol-mono" type="text" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono" placeholder="Camille Martin">
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;pol-grotesk&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Space Grotesk&lt;/label&gt;
+          &lt;input id=&quot;pol-grotesk&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk&quot; placeholder=&quot;Camille Martin&quot;&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;pol-mono&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Space Mono&lt;/label&gt;
+          &lt;input id=&quot;pol-mono&quot; type=&quot;text&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono&quot; placeholder=&quot;Camille Martin&quot;&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — couleurs</h3>
+                  
+                  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="msg-bleu" class="mb-1 block font-grotesk text-sm font-bold">Message</label>
+                      <textarea id="msg-bleu" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y">Une table près de l'écran, svp.</textarea>
+                    </div>
+                    <div>
+                      <label for="msg-vert" class="mb-1 block font-grotesk text-sm font-bold">Message</label>
+                      <textarea id="msg-vert" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-vert focus:outline-vert/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y" aria-describedby="msg-vert-aide">Une table près de l'écran, svp.</textarea>
+                      <p id="msg-vert-aide" class="mt-1 font-grotesk text-sm text-vert">Adresse valide.</p>
+                    </div>
+                    <div>
+                      <label for="msg-orange" class="mb-1 block font-grotesk text-sm font-bold">Message</label>
+                      <textarea id="msg-orange" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-orange focus:outline-orange/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y" aria-describedby="msg-orange-aide">Une table près de l'écran, svp.</textarea>
+                      <p id="msg-orange-aide" class="mt-1 font-grotesk text-sm text-orange">Vérifiez l'orthographe.</p>
+                    </div>
+                    <div>
+                      <label for="msg-rouge" class="mb-1 block font-grotesk text-sm font-bold">Message</label>
+                      <textarea id="msg-rouge" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-rouge focus:outline-rouge/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y" aria-describedby="msg-rouge-aide" aria-invalid="true">Une table près de l'écran, svp.</textarea>
+                      <p id="msg-rouge-aide" class="mt-1 font-grotesk text-sm text-rouge">Adresse incomplète.</p>
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;msg-bleu&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Message&lt;/label&gt;
+          &lt;textarea id=&quot;msg-bleu&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-vert&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Message&lt;/label&gt;
+          &lt;textarea id=&quot;msg-vert&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-vert focus:outline-vert/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot; aria-describedby=&quot;msg-vert-aide&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+          &lt;p id=&quot;msg-vert-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-vert&quot;&gt;Adresse valide.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-orange&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Message&lt;/label&gt;
+          &lt;textarea id=&quot;msg-orange&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-orange focus:outline-orange/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot; aria-describedby=&quot;msg-orange-aide&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+          &lt;p id=&quot;msg-orange-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-orange&quot;&gt;Vérifiez l&#x27;orthographe.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-rouge&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Message&lt;/label&gt;
+          &lt;textarea id=&quot;msg-rouge&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-rouge focus:outline-rouge/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot; aria-describedby=&quot;msg-rouge-aide&quot; aria-invalid=&quot;true&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+          &lt;p id=&quot;msg-rouge-aide&quot; class=&quot;mt-1 font-grotesk text-sm text-rouge&quot;&gt;Adresse incomplète.&lt;/p&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — tailles</h3>
+                  
+                  <div class="grid gap-6 sm:grid-cols-3 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="msg-sm" class="mb-1 block font-grotesk text-sm font-bold">Petit</label>
+                      <textarea id="msg-sm" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-2 py-1 text-sm font-grotesk min-h-24 resize-y" placeholder="Votre message…"></textarea>
+                    </div>
+                    <div>
+                      <label for="msg-md" class="mb-1 block font-grotesk text-sm font-bold">Moyen</label>
+                      <textarea id="msg-md" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y" placeholder="Votre message…"></textarea>
+                    </div>
+                    <div>
+                      <label for="msg-lg" class="mb-1 block font-grotesk text-sm font-bold">Grand</label>
+                      <textarea id="msg-lg" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-4 py-3 text-lg font-grotesk min-h-24 resize-y" placeholder="Votre message…"></textarea>
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;msg-sm&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Petit&lt;/label&gt;
+          &lt;textarea id=&quot;msg-sm&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-2 py-1 text-sm font-grotesk min-h-24 resize-y&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-md&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Moyen&lt;/label&gt;
+          &lt;textarea id=&quot;msg-md&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-lg&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Grand&lt;/label&gt;
+          &lt;textarea id=&quot;msg-lg&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-4 py-3 text-lg font-grotesk min-h-24 resize-y&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                <div class="mt-8 first:mt-0">
+                  <h3 class="mb-2 font-mono text-xs font-bold tracking-widest uppercase">Zone de texte — polices</h3>
+                  
+                  <div class="grid gap-6 sm:grid-cols-2 border-2 border-dashed border-encre/30 bg-creme/40 p-5">
+                    <div>
+                      <label for="msg-grotesk" class="mb-1 block font-grotesk text-sm font-bold">Space Grotesk</label>
+                      <textarea id="msg-grotesk" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y">Une table près de l'écran, svp.</textarea>
+                    </div>
+                    <div>
+                      <label for="msg-mono" class="mb-1 block font-grotesk text-sm font-bold">Space Mono</label>
+                      <textarea id="msg-mono" rows="3" class="w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono min-h-24 resize-y">Une table près de l'écran, svp.</textarea>
+                    </div>
+                  </div>
+                  <pre class="mt-4 overflow-x-auto border-2 border-encre bg-encre p-4 font-mono text-xs leading-relaxed text-creme sm:text-sm"><code>&lt;div&gt;
+          &lt;label for=&quot;msg-grotesk&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Space Grotesk&lt;/label&gt;
+          &lt;textarea id=&quot;msg-grotesk&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-grotesk min-h-24 resize-y&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          &lt;label for=&quot;msg-mono&quot; class=&quot;mb-1 block font-grotesk text-sm font-bold&quot;&gt;Space Mono&lt;/label&gt;
+          &lt;textarea id=&quot;msg-mono&quot; rows=&quot;3&quot; class=&quot;w-full border-2 bg-white text-encre placeholder:text-gris outline-offset-0 focus:outline-3 border-encre focus:border-bleu focus:outline-bleu/30 px-3 py-2 text-base font-mono min-h-24 resize-y&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+        &lt;/div&gt;</code></pre>
+                </div>
+                </div>
+              </section>
         </main>
     </div>
 
