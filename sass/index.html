@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutaliste — Bibliothèque de composants · Sass</title>
+    <meta name="description" content="Documentation de la bibliothèque de composants Brutaliste, version Sass.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dist/style.css">
+</head>
+
+<body>
+    <a href="#contenu" class="lien-evitement">Aller au contenu</a>
+
+    <header class="entete">
+        <div class="entete__contenu">
+            <div>
+                <p class="entete__surtitre">Bibliothèque de composants · Version Sass</p>
+                <h1 class="entete__titre">Brutaliste</h1>
+                <p class="entete__texte">Contours épais, ombres franches, couleurs pleines. 8 composants, 4 couleurs, 3
+                    tailles, 2 polices — sans une ligne de JavaScript.</p>
+                <a href="../tailwind/" class="entete__lien">Voir la version Tailwind CSS →</a>
+            </div>
+            <div class="entete__apercu">
+                <ul class="palette" aria-label="Couleurs">
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--bleu"></span><span
+                            class="palette__nom">bleu</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--vert"></span><span
+                            class="palette__nom">vert</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--orange"></span><span
+                            class="palette__nom">orange</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--rouge"></span><span
+                            class="palette__nom">rouge</span></li>
+                </ul>
+                <div class="polices">
+                    <p class="police"><span class="police__exemple">Aa</span><span class="police__nom">Space
+                            Grotesk</span></p>
+                    <p class="police"><span class="police__exemple police__exemple--mono">Aa</span><span
+                            class="police__nom">Space Mono</span></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="conteneur">
+        <nav class="navigation" aria-label="Composants">
+            <p class="navigation__titre">Composants</p>
+            <ul class="navigation__liste">
+                <li><a href="#bouton" class="navigation__lien">Bouton</a></li>
+                <li><a href="#badge" class="navigation__lien">Badge</a></li>
+                <li><a href="#progression" class="navigation__lien">Barre de progression</a></li>
+                <li><a href="#notification" class="navigation__lien">Notification</a></li>
+                <li><a href="#chargement" class="navigation__lien">Chargement</a></li>
+                <li><a href="#infobulle" class="navigation__lien">Infobulle</a></li>
+                <li><a href="#champs" class="navigation__lien">Champs de texte</a></li>
+                <li><a href="#cases" class="navigation__lien">Cases &amp; radios</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenu" class="contenu">
+        </main>
+    </div>
+
+    <footer class="pied">
+        <div class="pied__contenu">
+            <p>Brutaliste · Projet Sass &amp; Tailwind CSS · 2026</p>
+            <p>Équipe Sass : Aurélien Bouquillon &amp; Sacha Gorecki</p>
+        </div>
+    </footer>
+</body>
+
+</html>

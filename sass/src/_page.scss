@@ -1,0 +1,278 @@
+@use "sass:map";
+@use "variables" as *;
+@use "mixins" as *;
+
+.cache {
+  @include cache;
+}
+
+.lien-evitement {
+  @include cache;
+
+  &:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 50;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    overflow: visible;
+    clip: auto;
+    border: $bordure;
+    background-color: $blanc;
+    font-weight: 700;
+  }
+}
+
+.entete {
+  border-bottom: $bordure;
+
+  &__contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+
+    @include ecran($sm) {
+      padding: 2.5rem 1.5rem;
+    }
+
+    @include ecran($lg) {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 2.5rem 2rem;
+    }
+  }
+
+  &__surtitre {
+    @include petit-titre;
+  }
+
+  &__titre {
+    margin-top: 0.5rem;
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+
+    @include ecran($sm) {
+      font-size: 4.5rem;
+    }
+  }
+
+  &__texte {
+    max-width: 36rem;
+    margin-top: 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  &__lien {
+    display: inline-flex;
+    margin-top: 1.5rem;
+    padding: 0.5rem 1rem;
+    border: $bordure;
+    background-color: $blanc;
+    font-weight: 700;
+    @include brut-interactif;
+  }
+
+  &__apercu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 2rem;
+  }
+}
+
+.palette {
+  display: flex;
+  gap: 0.75rem;
+
+  &__couleur {
+    text-align: center;
+  }
+
+  &__carre {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    border: $bordure;
+
+    @each $nom, $couleur in $couleurs {
+      &--#{$nom} {
+        background-color: $couleur;
+      }
+    }
+  }
+
+  &__nom {
+    display: block;
+    margin-top: 0.25rem;
+    font-family: $police-mono;
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}
+
+.polices {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.police {
+  text-align: center;
+
+  &__exemple {
+    display: block;
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+
+    &--mono {
+      font-family: $police-mono;
+      font-weight: 400;
+    }
+  }
+
+  &__nom {
+    font-family: $police-mono;
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}
+
+.conteneur {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+
+  @include ecran($sm) {
+    padding: 0 1.5rem;
+  }
+
+  @include ecran($lg) {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+    gap: 2.5rem;
+    padding: 0 2rem;
+  }
+}
+
+.navigation {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 -1rem;
+  padding: 0.75rem 1rem;
+  border-bottom: $bordure;
+  background-color: $creme;
+
+  @include ecran($sm) {
+    margin: 0 -1.5rem;
+    padding: 0.75rem 1.5rem;
+  }
+
+  @include ecran($lg) {
+    top: 1.5rem;
+    align-self: start;
+    margin: 0;
+    padding: 2.5rem 0;
+    border-bottom: 0;
+  }
+
+  &__titre {
+    display: none;
+    margin-bottom: 0.75rem;
+    @include petit-titre;
+
+    @include ecran($lg) {
+      display: block;
+    }
+  }
+
+  &__liste {
+    display: flex;
+    gap: 0.5rem;
+    padding-bottom: 0.25rem;
+    overflow-x: auto;
+
+    @include ecran($lg) {
+      flex-direction: column;
+      gap: 0.25rem;
+      overflow: visible;
+    }
+  }
+
+  &__lien {
+    display: block;
+    flex-shrink: 0;
+    padding: 0.375rem 0.75rem;
+    border: $bordure;
+    background-color: $blanc;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+    white-space: nowrap;
+
+    &:hover {
+      background-color: $encre;
+      color: $blanc;
+    }
+
+    &:focus-visible {
+      outline: 3px solid map.get($couleurs, "bleu");
+      outline-offset: 2px;
+    }
+
+    @include ecran($lg) {
+      padding: 0.375rem 0.5rem;
+      border-color: transparent;
+      background-color: transparent;
+
+      &:hover {
+        border-color: $encre;
+        background-color: $encre;
+      }
+    }
+  }
+}
+
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  min-width: 0;
+  padding: 2.5rem 0;
+}
+
+.pied {
+  border-top: $bordure;
+
+  &__contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    font-family: $police-mono;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+
+    @include ecran($sm) {
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 1.5rem 1.5rem;
+    }
+
+    @include ecran($lg) {
+      padding: 1.5rem 2rem;
+    }
+  }
+}

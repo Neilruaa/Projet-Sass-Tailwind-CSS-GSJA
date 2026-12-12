@@ -1,0 +1,43 @@
+@use "variables" as *;
+
+@mixin ecran($taille) {
+  @media (min-width: $taille) {
+    @content;
+  }
+}
+
+@mixin cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+@mixin brut-interactif {
+  box-shadow: $ombre;
+  transition: transform 100ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 100ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    transform: translate(-0.125rem, -0.125rem);
+    box-shadow: $ombre-lg;
+  }
+
+  &:active {
+    transform: translate(0.25rem, 0.25rem);
+    box-shadow: none;
+  }
+}
+
+@mixin petit-titre {
+  font-family: $police-mono;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
