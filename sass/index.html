@@ -158,6 +158,119 @@
                     </div>
                 </div>
             </section>
+
+            <section id="progression" class="section">
+                <p class="section__numero">03</p>
+                <h2 class="section__titre">Barre de progression</h2>
+                <p class="section__texte">Indique l'avancement d'une tâche. La largeur du remplissage se règle avec
+                    <code>style="width: …%"</code> et <code>aria-valuenow</code>.</p>
+                <div class="section__exemples">
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Couleurs</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne">
+                            <div class="progression" role="progressbar" aria-valuenow="72" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--bleu" style="width: 72%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--vert" style="width: 100%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="45" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--orange" style="width: 45%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="18" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--rouge" style="width: 18%"></div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;72&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 72%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;100&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--vert&quot; style=&quot;width: 100%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;45&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--orange&quot; style=&quot;width: 45%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;18&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--rouge&quot; style=&quot;width: 18%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Tailles</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne-ecran">
+                            <div class="progression-groupe">
+                                <div class="progression progression--petit" role="progressbar" aria-valuenow="55"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-groupe">
+                                <div class="progression" role="progressbar" aria-valuenow="70" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-groupe">
+                                <div class="progression progression--grand" role="progressbar" aria-valuenow="80"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression progression--petit&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;55&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 55%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;70&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 70%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression progression--grand&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;80&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 80%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Polices</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne">
+                            <div class="progression-legende">
+                                <div class="progression-legende__texte"><span>Téléchargement</span><span>60 %</span>
+                                </div>
+                                <div class="progression" role="progressbar" aria-valuenow="60" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Téléchargement">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-legende progression-legende--mono">
+                                <div class="progression-legende__texte"><span>Téléchargement</span><span>60 %</span>
+                                </div>
+                                <div class="progression" role="progressbar" aria-valuenow="60" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Téléchargement">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression-legende&quot;&gt;
+  &lt;div class=&quot;progression-legende__texte&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-legende progression-legende--mono&quot;&gt;
+  &lt;div class=&quot;progression-legende__texte&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
         </main>
     </div>
 
