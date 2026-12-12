@@ -1,0 +1,18 @@
+{
+  "name": "brutaliste-sass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "sass src/style.scss dist/style.css --style=compressed --no-source-map",
+    "watch": "sass --watch src/style.scss dist/style.css --no-source-map"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
