@@ -57,8 +57,15 @@
                 <li><a href="#notification" class="navigation__lien">Notification</a></li>
                 <li><a href="#chargement" class="navigation__lien">Chargement</a></li>
                 <li><a href="#infobulle" class="navigation__lien">Infobulle</a></li>
-                <li><a href="#champs" class="navigation__lien">Champs de texte</a></li>
-                <li><a href="#cases" class="navigation__lien">Cases &amp; radios</a></li>
+                <li class="navigation__groupe">
+                    <a href="#champs" class="navigation__lien">Champ de formulaire</a>
+                    <ul class="navigation__sous-liste">
+                        <li><a href="#champ-texte" class="navigation__lien">Champ de texte</a></li>
+                        <li><a href="#zone-texte" class="navigation__lien">Zone de texte</a></li>
+                        <li><a href="#case-cocher" class="navigation__lien">Case à cocher</a></li>
+                        <li><a href="#bouton-radio" class="navigation__lien">Bouton radio</a></li>
+                    </ul>
+                </li>
             </ul>
         </nav>
 
@@ -268,6 +275,448 @@
     &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <section id="champs" class="section">
+                <p class="section__numero">07</p>
+                <h2 class="section__titre">Champ de formulaire</h2>
+
+                <div id="champ-texte" class="sous-section">
+                    <h3 class="sous-section__titre">Champ de texte</h3>
+                    <p class="section__texte">Champ de saisie sur une ligne avec les modificateurs
+                        <code>.champ__saisie--*</code> : bleu au focus par défaut, vert valide, orange avertissement,
+                        rouge erreur.</p>
+                    <div class="sous-section__exemples">
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Couleurs</h4>
+                            <p class="exemple__aide">Cliquez dans le premier champ pour voir l'état focus.</p>
+                            <div class="exemple__apercu exemple__apercu--grille-4">
+                                <div>
+                                    <label for="nom" class="champ__etiquette">Nom</label>
+                                    <input id="nom" type="text" class="champ__saisie" placeholder="Camille Martin">
+                                </div>
+                                <div>
+                                    <label for="email-ok" class="champ__etiquette">E-mail</label>
+                                    <input id="email-ok" type="text" class="champ__saisie champ__saisie--vert"
+                                        value="camille@exemple.fr" aria-describedby="email-ok-aide">
+                                    <p id="email-ok-aide" class="champ__aide champ__aide--vert">Adresse valide.</p>
+                                </div>
+                                <div>
+                                    <label for="email-warn" class="champ__etiquette">E-mail</label>
+                                    <input id="email-warn" type="text" class="champ__saisie champ__saisie--orange"
+                                        value="camille@exemple.fe" aria-describedby="email-warn-aide">
+                                    <p id="email-warn-aide" class="champ__aide champ__aide--orange">Vérifiez
+                                        l'orthographe.</p>
+                                </div>
+                                <div>
+                                    <label for="email-err" class="champ__etiquette">E-mail</label>
+                                    <input id="email-err" type="text" class="champ__saisie champ__saisie--rouge"
+                                        value="camille@" aria-describedby="email-err-aide" aria-invalid="true">
+                                    <p id="email-err-aide" class="champ__aide champ__aide--rouge">Adresse incomplète.
+                                    </p>
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;nom&quot; class=&quot;champ__etiquette&quot;&gt;Nom&lt;/label&gt;
+  &lt;input id=&quot;nom&quot; type=&quot;text&quot; class=&quot;champ__saisie&quot; placeholder=&quot;Camille Martin&quot;&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;email-ok&quot; class=&quot;champ__etiquette&quot;&gt;E-mail&lt;/label&gt;
+  &lt;input id=&quot;email-ok&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--vert&quot; value=&quot;camille@exemple.fr&quot; aria-describedby=&quot;email-ok-aide&quot;&gt;
+  &lt;p id=&quot;email-ok-aide&quot; class=&quot;champ__aide champ__aide--vert&quot;&gt;Adresse valide.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;email-warn&quot; class=&quot;champ__etiquette&quot;&gt;E-mail&lt;/label&gt;
+  &lt;input id=&quot;email-warn&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--orange&quot; value=&quot;camille@exemple.fe&quot; aria-describedby=&quot;email-warn-aide&quot;&gt;
+  &lt;p id=&quot;email-warn-aide&quot; class=&quot;champ__aide champ__aide--orange&quot;&gt;Vérifiez l&#x27;orthographe.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;email-err&quot; class=&quot;champ__etiquette&quot;&gt;E-mail&lt;/label&gt;
+  &lt;input id=&quot;email-err&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--rouge&quot; value=&quot;camille@&quot; aria-describedby=&quot;email-err-aide&quot; aria-invalid=&quot;true&quot;&gt;
+  &lt;p id=&quot;email-err-aide&quot; class=&quot;champ__aide champ__aide--rouge&quot;&gt;Adresse incomplète.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Tailles</h4>
+                            <div class="exemple__apercu exemple__apercu--grille-3">
+                                <div>
+                                    <label for="taille-sm" class="champ__etiquette">Petit</label>
+                                    <input id="taille-sm" type="text" class="champ__saisie champ__saisie--petit"
+                                        placeholder="Petit">
+                                </div>
+                                <div>
+                                    <label for="taille-md" class="champ__etiquette">Moyen</label>
+                                    <input id="taille-md" type="text" class="champ__saisie" placeholder="Moyen">
+                                </div>
+                                <div>
+                                    <label for="taille-lg" class="champ__etiquette">Grand</label>
+                                    <input id="taille-lg" type="text" class="champ__saisie champ__saisie--grand"
+                                        placeholder="Grand">
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;taille-sm&quot; class=&quot;champ__etiquette&quot;&gt;Petit&lt;/label&gt;
+  &lt;input id=&quot;taille-sm&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--petit&quot; placeholder=&quot;Petit&quot;&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;taille-md&quot; class=&quot;champ__etiquette&quot;&gt;Moyen&lt;/label&gt;
+  &lt;input id=&quot;taille-md&quot; type=&quot;text&quot; class=&quot;champ__saisie&quot; placeholder=&quot;Moyen&quot;&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;taille-lg&quot; class=&quot;champ__etiquette&quot;&gt;Grand&lt;/label&gt;
+  &lt;input id=&quot;taille-lg&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--grand&quot; placeholder=&quot;Grand&quot;&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Polices</h4>
+                            <div class="exemple__apercu exemple__apercu--grille-2">
+                                <div>
+                                    <label for="pol-grotesk" class="champ__etiquette">Space Grotesk</label>
+                                    <input id="pol-grotesk" type="text" class="champ__saisie"
+                                        placeholder="Camille Martin">
+                                </div>
+                                <div>
+                                    <label for="pol-mono" class="champ__etiquette">Space Mono</label>
+                                    <input id="pol-mono" type="text" class="champ__saisie champ__saisie--mono"
+                                        placeholder="Camille Martin">
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;pol-grotesk&quot; class=&quot;champ__etiquette&quot;&gt;Space Grotesk&lt;/label&gt;
+  &lt;input id=&quot;pol-grotesk&quot; type=&quot;text&quot; class=&quot;champ__saisie&quot; placeholder=&quot;Camille Martin&quot;&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;pol-mono&quot; class=&quot;champ__etiquette&quot;&gt;Space Mono&lt;/label&gt;
+  &lt;input id=&quot;pol-mono&quot; type=&quot;text&quot; class=&quot;champ__saisie champ__saisie--mono&quot; placeholder=&quot;Camille Martin&quot;&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="zone-texte" class="sous-section">
+                    <h3 class="sous-section__titre">Zone de texte</h3>
+                    <p class="section__texte">Zone de saisie multiligne redimensionnable verticalement avec le
+                        modificateur <code>.champ__saisie--zone</code> appliqué sur <code>&lt;textarea&gt;</code>.</p>
+                    <div class="sous-section__exemples">
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Couleurs</h4>
+                            <div class="exemple__apercu exemple__apercu--grille-4">
+                                <div>
+                                    <label for="msg-bleu" class="champ__etiquette">Message</label>
+                                    <textarea id="msg-bleu" rows="3"
+                                        class="champ__saisie champ__saisie--zone">Une table près de l'écran, svp.</textarea>
+                                </div>
+                                <div>
+                                    <label for="msg-vert" class="champ__etiquette">Message</label>
+                                    <textarea id="msg-vert" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--vert"
+                                        aria-describedby="msg-vert-aide">Une table près de l'écran, svp.</textarea>
+                                    <p id="msg-vert-aide" class="champ__aide champ__aide--vert">Message valide.</p>
+                                </div>
+                                <div>
+                                    <label for="msg-orange" class="champ__etiquette">Message</label>
+                                    <textarea id="msg-orange" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--orange"
+                                        aria-describedby="msg-orange-aide">Une table près de l'écran, svp.</textarea>
+                                    <p id="msg-orange-aide" class="champ__aide champ__aide--orange">Vérifiez
+                                        l'orthographe.</p>
+                                </div>
+                                <div>
+                                    <label for="msg-rouge" class="champ__etiquette">Message</label>
+                                    <textarea id="msg-rouge" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--rouge"
+                                        aria-describedby="msg-rouge-aide"
+                                        aria-invalid="true">Une table près de l'écran, svp.</textarea>
+                                    <p id="msg-rouge-aide" class="champ__aide champ__aide--rouge">Message incomplet.</p>
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;msg-bleu&quot; class=&quot;champ__etiquette&quot;&gt;Message&lt;/label&gt;
+  &lt;textarea id=&quot;msg-bleu&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-vert&quot; class=&quot;champ__etiquette&quot;&gt;Message&lt;/label&gt;
+  &lt;textarea id=&quot;msg-vert&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--vert&quot; aria-describedby=&quot;msg-vert-aide&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+  &lt;p id=&quot;msg-vert-aide&quot; class=&quot;champ__aide champ__aide--vert&quot;&gt;Message valide.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-orange&quot; class=&quot;champ__etiquette&quot;&gt;Message&lt;/label&gt;
+  &lt;textarea id=&quot;msg-orange&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--orange&quot; aria-describedby=&quot;msg-orange-aide&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+  &lt;p id=&quot;msg-orange-aide&quot; class=&quot;champ__aide champ__aide--orange&quot;&gt;Vérifiez l&#x27;orthographe.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-rouge&quot; class=&quot;champ__etiquette&quot;&gt;Message&lt;/label&gt;
+  &lt;textarea id=&quot;msg-rouge&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--rouge&quot; aria-describedby=&quot;msg-rouge-aide&quot; aria-invalid=&quot;true&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+  &lt;p id=&quot;msg-rouge-aide&quot; class=&quot;champ__aide champ__aide--rouge&quot;&gt;Message incomplet.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Tailles</h4>
+                            <div class="exemple__apercu exemple__apercu--grille-3">
+                                <div>
+                                    <label for="msg-sm" class="champ__etiquette">Petit</label>
+                                    <textarea id="msg-sm" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--petit"
+                                        placeholder="Votre message…"></textarea>
+                                </div>
+                                <div>
+                                    <label for="msg-md" class="champ__etiquette">Moyen</label>
+                                    <textarea id="msg-md" rows="3" class="champ__saisie champ__saisie--zone"
+                                        placeholder="Votre message…"></textarea>
+                                </div>
+                                <div>
+                                    <label for="msg-lg" class="champ__etiquette">Grand</label>
+                                    <textarea id="msg-lg" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--grand"
+                                        placeholder="Votre message…"></textarea>
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;msg-sm&quot; class=&quot;champ__etiquette&quot;&gt;Petit&lt;/label&gt;
+  &lt;textarea id=&quot;msg-sm&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--petit&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-md&quot; class=&quot;champ__etiquette&quot;&gt;Moyen&lt;/label&gt;
+  &lt;textarea id=&quot;msg-md&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-lg&quot; class=&quot;champ__etiquette&quot;&gt;Grand&lt;/label&gt;
+  &lt;textarea id=&quot;msg-lg&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--grand&quot; placeholder=&quot;Votre message…&quot;&gt;&lt;/textarea&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Polices</h4>
+                            <div class="exemple__apercu exemple__apercu--grille-2">
+                                <div>
+                                    <label for="msg-grotesk" class="champ__etiquette">Space Grotesk</label>
+                                    <textarea id="msg-grotesk" rows="3"
+                                        class="champ__saisie champ__saisie--zone">Une table près de l'écran, svp.</textarea>
+                                </div>
+                                <div>
+                                    <label for="msg-mono" class="champ__etiquette">Space Mono</label>
+                                    <textarea id="msg-mono" rows="3"
+                                        class="champ__saisie champ__saisie--zone champ__saisie--mono">Une table près de l'écran, svp.</textarea>
+                                </div>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;div&gt;
+  &lt;label for=&quot;msg-grotesk&quot; class=&quot;champ__etiquette&quot;&gt;Space Grotesk&lt;/label&gt;
+  &lt;textarea id=&quot;msg-grotesk&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+  &lt;label for=&quot;msg-mono&quot; class=&quot;champ__etiquette&quot;&gt;Space Mono&lt;/label&gt;
+  &lt;textarea id=&quot;msg-mono&quot; rows=&quot;3&quot; class=&quot;champ__saisie champ__saisie--zone champ__saisie--mono&quot;&gt;Une table près de l&#x27;écran, svp.&lt;/textarea&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="case-cocher" class="sous-section">
+                    <h3 class="sous-section__titre">Case à cocher</h3>
+                    <p class="section__texte">Contrôles personnalisés en Sass avec <code>appearance: none</code> et les
+                        modificateurs BEM <code>.case--*</code> et <code>.choix--*</code> pour un rendu identique sur
+                        tous les navigateurs. Cliquez pour les tester.</p>
+                    <div class="sous-section__exemples">
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Couleurs</h4>
+                            <div class="exemple__apercu">
+                                <label for="case-bleu" class="choix">
+                                    <input id="case-bleu" type="checkbox" class="case case--bleu" checked>
+                                    Scène A
+                                </label>
+                                <label for="case-vert" class="choix">
+                                    <input id="case-vert" type="checkbox" class="case case--vert" checked>
+                                    Scène B
+                                </label>
+                                <label for="case-orange" class="choix">
+                                    <input id="case-orange" type="checkbox" class="case case--orange" checked>
+                                    Scène C
+                                </label>
+                                <label for="case-rouge" class="choix">
+                                    <input id="case-rouge" type="checkbox" class="case case--rouge" checked>
+                                    Complet
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;case-bleu&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-bleu&quot; type=&quot;checkbox&quot; class=&quot;case case--bleu&quot; checked&gt;
+  Scène A
+&lt;/label&gt;
+&lt;label for=&quot;case-vert&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-vert&quot; type=&quot;checkbox&quot; class=&quot;case case--vert&quot; checked&gt;
+  Scène B
+&lt;/label&gt;
+&lt;label for=&quot;case-orange&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-orange&quot; type=&quot;checkbox&quot; class=&quot;case case--orange&quot; checked&gt;
+  Scène C
+&lt;/label&gt;
+&lt;label for=&quot;case-rouge&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-rouge&quot; type=&quot;checkbox&quot; class=&quot;case case--rouge&quot; checked&gt;
+  Complet
+&lt;/label&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Tailles</h4>
+                            <div class="exemple__apercu">
+                                <label for="case-petit" class="choix choix--petit">
+                                    <input id="case-petit" type="checkbox" class="case case--petit" checked>
+                                    Petit
+                                </label>
+                                <label for="case-moyen" class="choix">
+                                    <input id="case-moyen" type="checkbox" class="case" checked>
+                                    Moyen
+                                </label>
+                                <label for="case-grand" class="choix choix--grand">
+                                    <input id="case-grand" type="checkbox" class="case case--grand" checked>
+                                    Grand
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;case-petit&quot; class=&quot;choix choix--petit&quot;&gt;
+  &lt;input id=&quot;case-petit&quot; type=&quot;checkbox&quot; class=&quot;case case--petit&quot; checked&gt;
+  Petit
+&lt;/label&gt;
+&lt;label for=&quot;case-moyen&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-moyen&quot; type=&quot;checkbox&quot; class=&quot;case&quot; checked&gt;
+  Moyen
+&lt;/label&gt;
+&lt;label for=&quot;case-grand&quot; class=&quot;choix choix--grand&quot;&gt;
+  &lt;input id=&quot;case-grand&quot; type=&quot;checkbox&quot; class=&quot;case case--grand&quot; checked&gt;
+  Grand
+&lt;/label&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Polices</h4>
+                            <div class="exemple__apercu">
+                                <label for="case-grotesk" class="choix">
+                                    <input id="case-grotesk" type="checkbox" class="case" checked>
+                                    Space Grotesk
+                                </label>
+                                <label for="case-mono" class="choix choix--mono">
+                                    <input id="case-mono" type="checkbox" class="case" checked>
+                                    Space Mono
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;case-grotesk&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;case-grotesk&quot; type=&quot;checkbox&quot; class=&quot;case&quot; checked&gt;
+  Space Grotesk
+&lt;/label&gt;
+&lt;label for=&quot;case-mono&quot; class=&quot;choix choix--mono&quot;&gt;
+  &lt;input id=&quot;case-mono&quot; type=&quot;checkbox&quot; class=&quot;case&quot; checked&gt;
+  Space Mono
+&lt;/label&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="bouton-radio" class="sous-section">
+                    <h3 class="sous-section__titre">Bouton radio</h3>
+                    <p class="section__texte">Boutons radio personnalisés en Sass via <code>.radio--*</code> et
+                        <code>.choix--*</code>. La pastille centrale utilise <code>::before</code> et la palette
+                        <code>$couleurs</code>.</p>
+                    <div class="sous-section__exemples">
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Couleurs</h4>
+                            <p class="exemple__aide">Chaque radio a son propre groupe ici pour montrer les 4 couleurs
+                                cochées.</p>
+                            <div class="exemple__apercu">
+                                <label for="radio-bleu" class="choix">
+                                    <input id="radio-bleu" type="radio" name="radio-bleu" class="radio radio--bleu"
+                                        checked>
+                                    Scène A
+                                </label>
+                                <label for="radio-vert" class="choix">
+                                    <input id="radio-vert" type="radio" name="radio-vert" class="radio radio--vert"
+                                        checked>
+                                    Scène B
+                                </label>
+                                <label for="radio-orange" class="choix">
+                                    <input id="radio-orange" type="radio" name="radio-orange"
+                                        class="radio radio--orange" checked>
+                                    Scène C
+                                </label>
+                                <label for="radio-rouge" class="choix">
+                                    <input id="radio-rouge" type="radio" name="radio-rouge" class="radio radio--rouge"
+                                        checked>
+                                    Complet
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;radio-bleu&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-bleu&quot; type=&quot;radio&quot; name=&quot;radio-bleu&quot; class=&quot;radio radio--bleu&quot; checked&gt;
+  Scène A
+&lt;/label&gt;
+&lt;label for=&quot;radio-vert&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-vert&quot; type=&quot;radio&quot; name=&quot;radio-vert&quot; class=&quot;radio radio--vert&quot; checked&gt;
+  Scène B
+&lt;/label&gt;
+&lt;label for=&quot;radio-orange&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-orange&quot; type=&quot;radio&quot; name=&quot;radio-orange&quot; class=&quot;radio radio--orange&quot; checked&gt;
+  Scène C
+&lt;/label&gt;
+&lt;label for=&quot;radio-rouge&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-rouge&quot; type=&quot;radio&quot; name=&quot;radio-rouge&quot; class=&quot;radio radio--rouge&quot; checked&gt;
+  Complet
+&lt;/label&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Tailles</h4>
+                            <div class="exemple__apercu">
+                                <label for="radio-petit" class="choix choix--petit">
+                                    <input id="radio-petit" type="radio" name="radio-taille"
+                                        class="radio radio--petit">
+                                    Petit
+                                </label>
+                                <label for="radio-moyen" class="choix">
+                                    <input id="radio-moyen" type="radio" name="radio-taille" class="radio" checked>
+                                    Moyen
+                                </label>
+                                <label for="radio-grand" class="choix choix--grand">
+                                    <input id="radio-grand" type="radio" name="radio-taille"
+                                        class="radio radio--grand">
+                                    Grand
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;radio-petit&quot; class=&quot;choix choix--petit&quot;&gt;
+  &lt;input id=&quot;radio-petit&quot; type=&quot;radio&quot; name=&quot;radio-taille&quot; class=&quot;radio radio--petit&quot;&gt;
+  Petit
+&lt;/label&gt;
+&lt;label for=&quot;radio-moyen&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-moyen&quot; type=&quot;radio&quot; name=&quot;radio-taille&quot; class=&quot;radio&quot; checked&gt;
+  Moyen
+&lt;/label&gt;
+&lt;label for=&quot;radio-grand&quot; class=&quot;choix choix--grand&quot;&gt;
+  &lt;input id=&quot;radio-grand&quot; type=&quot;radio&quot; name=&quot;radio-taille&quot; class=&quot;radio radio--grand&quot;&gt;
+  Grand
+&lt;/label&gt;</code></pre>
+                        </div>
+
+                        <div class="exemple">
+                            <h4 class="exemple__titre">Polices</h4>
+                            <div class="exemple__apercu">
+                                <label for="radio-grotesk" class="choix">
+                                    <input id="radio-grotesk" type="radio" name="radio-police" class="radio" checked>
+                                    Space Grotesk
+                                </label>
+                                <label for="radio-mono" class="choix choix--mono">
+                                    <input id="radio-mono" type="radio" name="radio-police" class="radio">
+                                    Space Mono
+                                </label>
+                            </div>
+                            <pre class="exemple__code"><code>&lt;label for=&quot;radio-grotesk&quot; class=&quot;choix&quot;&gt;
+  &lt;input id=&quot;radio-grotesk&quot; type=&quot;radio&quot; name=&quot;radio-police&quot; class=&quot;radio&quot; checked&gt;
+  Space Grotesk
+&lt;/label&gt;
+&lt;label for=&quot;radio-mono&quot; class=&quot;choix choix--mono&quot;&gt;
+  &lt;input id=&quot;radio-mono&quot; type=&quot;radio&quot; name=&quot;radio-police&quot; class=&quot;radio&quot;&gt;
+  Space Mono
+&lt;/label&gt;</code></pre>
+                        </div>
                     </div>
                 </div>
             </section>

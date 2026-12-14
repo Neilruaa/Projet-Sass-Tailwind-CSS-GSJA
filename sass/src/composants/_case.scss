@@ -1,0 +1,139 @@
+@use "sass:map";
+@use "../variables" as *;
+
+.choix {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: 2.25rem;
+  font-family: $police-grotesk;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  cursor: pointer;
+
+  @media (pointer: coarse) {
+    min-block-size: 2.75rem;
+  }
+
+  &--petit {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  &--grand {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  &--mono {
+    font-family: $police-mono;
+  }
+}
+
+.case,
+.radio {
+  appearance: none;
+  -webkit-appearance: none;
+  display: grid;
+  place-content: center;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: $bordure;
+  background-color: $blanc;
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    width: 0.625rem;
+    height: 0.625rem;
+    transform: scale(0);
+    transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1);
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+
+    @media (forced-colors: active) {
+      background-color: CanvasText;
+    }
+  }
+
+  &:checked::before {
+    transform: scale(1);
+  }
+
+  &:focus-visible {
+    outline: 3px solid $encre;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  &--petit {
+    width: 1rem;
+    height: 1rem;
+
+    &::before {
+      width: 0.5rem;
+      height: 0.5rem;
+    }
+  }
+
+  &--grand {
+    width: 1.5rem;
+    height: 1.5rem;
+
+    &::before {
+      width: 0.875rem;
+      height: 0.875rem;
+    }
+  }
+}
+
+.case {
+  &::before {
+    background-color: $blanc;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+  }
+
+  &:checked {
+    border-color: map.get($couleurs, "bleu");
+    background-color: map.get($couleurs, "bleu");
+  }
+
+  @each $nom, $couleur in $couleurs {
+    &--#{$nom}:checked {
+      border-color: $couleur;
+      background-color: $couleur;
+    }
+  }
+}
+
+.radio {
+  border-radius: 9999px;
+
+  &::before {
+    border-radius: 9999px;
+    background-color: map.get($couleurs, "bleu");
+  }
+
+  &:checked {
+    border-color: map.get($couleurs, "bleu");
+  }
+
+  @each $nom, $couleur in $couleurs {
+    &--#{$nom} {
+      &::before {
+        background-color: $couleur;
+      }
+
+      &:checked {
+        border-color: $couleur;
+      }
+    }
+  }
+}

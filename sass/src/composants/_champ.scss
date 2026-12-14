@@ -1,0 +1,83 @@
+@use "sass:color";
+@use "sass:map";
+@use "../variables" as *;
+
+.champ {
+  &__etiquette {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-family: $police-grotesk;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+  }
+
+  &__saisie {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: $bordure;
+    background-color: $blanc;
+    color: $encre;
+    font-family: $police-grotesk;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    outline-offset: 0;
+
+    &::placeholder {
+      color: $gris;
+    }
+
+    &:focus {
+      border-color: map.get($couleurs, "bleu");
+      outline: 3px solid color.change(map.get($couleurs, "bleu"), $alpha: 0.3);
+    }
+
+    @each $nom, $couleur in $couleurs {
+      &--#{$nom} {
+        @if $nom != "bleu" {
+          border-color: $couleur;
+        }
+
+        &:focus {
+          border-color: $couleur;
+          outline: 3px solid color.change($couleur, $alpha: 0.3);
+        }
+      }
+    }
+
+    &--petit {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+    }
+
+    &--grand {
+      padding: 0.75rem 1rem;
+      font-size: 1.125rem;
+      line-height: 1.75rem;
+    }
+
+    &--mono {
+      font-family: $police-mono;
+    }
+
+    &--zone {
+      min-height: 6rem;
+      resize: vertical;
+    }
+  }
+
+  &__aide {
+    margin-top: 0.25rem;
+    font-family: $police-grotesk;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+
+    @each $nom, $couleur in $couleurs {
+      &--#{$nom} {
+        color: $couleur;
+      }
+    }
+  }
+}
