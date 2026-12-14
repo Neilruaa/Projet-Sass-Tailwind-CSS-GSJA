@@ -1,0 +1,30 @@
+$encre: #111111;
+$blanc: #ffffff;
+$creme: #fdf4de;
+$gris: #6b6b6b;
+
+$couleurs: (
+  "bleu": #1f45d6,
+  "vert": #0b7a4f,
+  "orange": #c2410c,
+  "rouge": #be123c,
+);
+
+$couleurs-pales: (
+  "bleu": #c8d6fd,
+  "vert": #b9f0d6,
+  "orange": #fdd5b3,
+  "rouge": #fcc5d3,
+);
+
+$police-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+$police-mono: "Space Mono", ui-monospace, monospace;
+
+$ombre-sm: 2px 2px 0 0 $encre;
+$ombre: 4px 4px 0 0 $encre;
+$ombre-lg: 6px 6px 0 0 $encre;
+
+$bordure: 2px solid $encre;
+
+$sm: 640px;
+$lg: 1024px;

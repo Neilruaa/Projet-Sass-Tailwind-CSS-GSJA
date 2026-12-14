@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutaliste — Bibliothèque de composants · Sass</title>
+    <meta name="description" content="Documentation de la bibliothèque de composants Brutaliste, version Sass.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dist/style.css">
+</head>
+
+<body>
+    <a href="#contenu" class="lien-evitement">Aller au contenu</a>
+
+    <header class="entete">
+        <div class="entete__contenu">
+            <div>
+                <p class="entete__surtitre">Bibliothèque de composants · Version Sass</p>
+                <h1 class="entete__titre">Brutaliste</h1>
+                <p class="entete__texte">Contours épais, ombres franches, couleurs pleines. 8 composants, 4 couleurs, 3
+                    tailles, 2 polices — sans une ligne de JavaScript.</p>
+                <a href="../tailwind/" class="entete__lien">Voir la version Tailwind CSS →</a>
+            </div>
+            <div class="entete__apercu">
+                <ul class="palette" aria-label="Couleurs">
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--bleu"></span><span
+                            class="palette__nom">bleu</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--vert"></span><span
+                            class="palette__nom">vert</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--orange"></span><span
+                            class="palette__nom">orange</span></li>
+                    <li class="palette__couleur"><span class="palette__carre palette__carre--rouge"></span><span
+                            class="palette__nom">rouge</span></li>
+                </ul>
+                <div class="polices">
+                    <p class="police"><span class="police__exemple">Aa</span><span class="police__nom">Space
+                            Grotesk</span></p>
+                    <p class="police"><span class="police__exemple police__exemple--mono">Aa</span><span
+                            class="police__nom">Space Mono</span></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="conteneur">
+        <nav class="navigation" aria-label="Composants">
+            <p class="navigation__titre">Composants</p>
+            <ul class="navigation__liste">
+                <li><a href="#bouton" class="navigation__lien">Bouton</a></li>
+                <li><a href="#badge" class="navigation__lien">Badge</a></li>
+                <li><a href="#progression" class="navigation__lien">Barre de progression</a></li>
+                <li><a href="#notification" class="navigation__lien">Notification</a></li>
+                <li><a href="#chargement" class="navigation__lien">Chargement</a></li>
+                <li><a href="#infobulle" class="navigation__lien">Infobulle</a></li>
+                <li><a href="#champs" class="navigation__lien">Champs de texte</a></li>
+                <li><a href="#cases" class="navigation__lien">Cases &amp; radios</a></li>
+            </ul>
+        </nav>
+
+        <main id="contenu" class="contenu">
+            <section id="bouton" class="section">
+                <p class="section__numero">01</p>
+                <h2 class="section__titre">Bouton</h2>
+                <p class="section__texte">Bouton d'action au contour épais et à l'ombre décalée. Au survol il se
+                    soulève, au clic il s'enfonce.</p>
+                <div class="section__exemples">
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Couleurs</h3>
+                        <div class="exemple__apercu">
+                            <button type="button" class="bouton bouton--bleu">Scène A</button>
+                            <button type="button" class="bouton bouton--vert">Scène B</button>
+                            <button type="button" class="bouton bouton--orange">Scène C</button>
+                            <button type="button" class="bouton bouton--rouge">Complet</button>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu&quot;&gt;Scène A&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--vert&quot;&gt;Scène B&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--orange&quot;&gt;Scène C&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--rouge&quot;&gt;Complet&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Tailles</h3>
+                        <div class="exemple__apercu">
+                            <button type="button" class="bouton bouton--bleu bouton--petit">Petit</button>
+                            <button type="button" class="bouton bouton--bleu">Moyen</button>
+                            <button type="button" class="bouton bouton--bleu bouton--grand">Grand</button>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu bouton--petit&quot;&gt;Petit&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu&quot;&gt;Moyen&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu bouton--grand&quot;&gt;Grand&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Polices</h3>
+                        <div class="exemple__apercu">
+                            <button type="button" class="bouton bouton--bleu">Space Grotesk</button>
+                            <button type="button" class="bouton bouton--bleu bouton--mono">Space Mono</button>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu&quot;&gt;Space Grotesk&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu bouton--mono&quot;&gt;Space Mono&lt;/button&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">États</h3>
+                        <p class="exemple__aide">Survolez, cliquez ou naviguez au clavier (Tab) pour voir les
+                            interactions.</p>
+                        <div class="exemple__apercu">
+                            <button type="button" class="bouton bouton--blanc">Secondaire</button>
+                            <button type="button" class="bouton bouton--bleu" disabled>Désactivé</button>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;button type=&quot;button&quot; class=&quot;bouton bouton--blanc&quot;&gt;Secondaire&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;bouton bouton--bleu&quot; disabled&gt;Désactivé&lt;/button&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <section id="badge" class="section">
+                <p class="section__numero">02</p>
+                <h2 class="section__titre">Badge</h2>
+                <p class="section__texte">Étiquette courte pour signaler un statut ou une catégorie.</p>
+                <div class="section__exemples">
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Couleurs</h3>
+                        <div class="exemple__apercu">
+                            <span class="badge badge--bleu-pale">Vendredi</span>
+                            <span class="badge badge--vert-pale">Samedi</span>
+                            <span class="badge badge--orange-pale">Dernières places</span>
+                            <span class="badge badge--rouge-pale">Complet</span>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;span class=&quot;badge badge--bleu-pale&quot;&gt;Vendredi&lt;/span&gt;
+&lt;span class=&quot;badge badge--vert-pale&quot;&gt;Samedi&lt;/span&gt;
+&lt;span class=&quot;badge badge--orange-pale&quot;&gt;Dernières places&lt;/span&gt;
+&lt;span class=&quot;badge badge--rouge-pale&quot;&gt;Complet&lt;/span&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Tailles</h3>
+                        <p class="exemple__aide">Variante pleine : remplacez <code>badge--bleu-pale</code> par
+                            <code>badge--bleu</code>.</p>
+                        <div class="exemple__apercu">
+                            <span class="badge badge--bleu badge--petit">S</span>
+                            <span class="badge badge--bleu">M</span>
+                            <span class="badge badge--bleu badge--grand">L</span>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;span class=&quot;badge badge--bleu badge--petit&quot;&gt;S&lt;/span&gt;
+&lt;span class=&quot;badge badge--bleu&quot;&gt;M&lt;/span&gt;
+&lt;span class=&quot;badge badge--bleu badge--grand&quot;&gt;L&lt;/span&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Polices</h3>
+                        <div class="exemple__apercu">
+                            <span class="badge badge--bleu-pale">Space Grotesk</span>
+                            <span class="badge badge--bleu-pale badge--mono">Space Mono</span>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;span class=&quot;badge badge--bleu-pale&quot;&gt;Space Grotesk&lt;/span&gt;
+&lt;span class=&quot;badge badge--bleu-pale badge--mono&quot;&gt;Space Mono&lt;/span&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <section id="progression" class="section">
+                <p class="section__numero">03</p>
+                <h2 class="section__titre">Barre de progression</h2>
+                <p class="section__texte">Indique l'avancement d'une tâche. La largeur du remplissage se règle avec
+                    <code>style="width: …%"</code> et <code>aria-valuenow</code>.</p>
+                <div class="section__exemples">
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Couleurs</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne">
+                            <div class="progression" role="progressbar" aria-valuenow="72" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--bleu" style="width: 72%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--vert" style="width: 100%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="45" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--orange" style="width: 45%"></div>
+                            </div>
+                            <div class="progression" role="progressbar" aria-valuenow="18" aria-valuemin="0"
+                                aria-valuemax="100">
+                                <div class="progression__barre progression__barre--rouge" style="width: 18%"></div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;72&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 72%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;100&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--vert&quot; style=&quot;width: 100%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;45&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--orange&quot; style=&quot;width: 45%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;18&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+  &lt;div class=&quot;progression__barre progression__barre--rouge&quot; style=&quot;width: 18%&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Tailles</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne-ecran">
+                            <div class="progression-groupe">
+                                <div class="progression progression--petit" role="progressbar" aria-valuenow="55"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-groupe">
+                                <div class="progression" role="progressbar" aria-valuenow="70" aria-valuemin="0"
+                                    aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-groupe">
+                                <div class="progression progression--grand" role="progressbar" aria-valuenow="80"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression progression--petit&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;55&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 55%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;70&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 70%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-groupe&quot;&gt;
+  &lt;div class=&quot;progression progression--grand&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;80&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 80%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="exemple">
+                        <h3 class="exemple__titre">Polices</h3>
+                        <div class="exemple__apercu exemple__apercu--colonne">
+                            <div class="progression-legende">
+                                <div class="progression-legende__texte"><span>Téléchargement</span><span>60 %</span>
+                                </div>
+                                <div class="progression" role="progressbar" aria-valuenow="60" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Téléchargement">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div class="progression-legende progression-legende--mono">
+                                <div class="progression-legende__texte"><span>Téléchargement</span><span>60 %</span>
+                                </div>
+                                <div class="progression" role="progressbar" aria-valuenow="60" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Téléchargement">
+                                    <div class="progression__barre progression__barre--bleu" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <pre class="exemple__code"><code>&lt;div class=&quot;progression-legende&quot;&gt;
+  &lt;div class=&quot;progression-legende__texte&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;progression-legende progression-legende--mono&quot;&gt;
+  &lt;div class=&quot;progression-legende__texte&quot;&gt;&lt;span&gt;Téléchargement&lt;/span&gt;&lt;span&gt;60 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;progression&quot; role=&quot;progressbar&quot; aria-valuenow=&quot;60&quot; aria-valuemin=&quot;0&quot; aria-valuemax=&quot;100&quot; aria-label=&quot;Téléchargement&quot;&gt;
+    &lt;div class=&quot;progression__barre progression__barre--bleu&quot; style=&quot;width: 60%&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="pied">
+        <div class="pied__contenu">
+            <p>Brutaliste · Projet Sass &amp; Tailwind CSS · 2026</p>
+            <p>Équipe Sass : Aurélien Bouquillon &amp; Sacha Gorecki</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutaliste — Version Sass</title>
+    <meta name="description" content="Comparateur interactif entre la version Sass et la version Tailwind CSS de la bibliothèque Brutaliste.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --creme: #fdf4de;
+            --encre: #111111;
+            --blanc: #ffffff;
+            --bleu: #1f45d6;
+            --vert: #0b7a4f;
+            --ombre-sm: 2px 2px 0 0 var(--encre);
+            --police-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+            --police-mono: "Space Mono", ui-monospace, monospace;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background-color: var(--creme);
+            color: var(--encre);
+            font-family: var(--police-grotesk);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .cache:where(:not(:focus-within, :active)) {
+            position: absolute !important;
+            clip-path: inset(50%) !important;
+            overflow: hidden !important;
+            width: 1px !important;
+            height: 1px !important;
+            margin: -1px !important;
+            padding: 0 !important;
+            border: 0 !important;
+            white-space: nowrap !important;
+        }
+
+        .barre {
+            flex-shrink: 0;
+            border-bottom: 2px solid var(--encre);
+            background-color: var(--creme);
+        }
+
+        .barre__contenu {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1.5rem;
+            max-width: 80rem;
+            margin: 0 auto;
+            padding: 0.625rem 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .barre__contenu {
+                padding: 0.625rem 1.5rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .barre__contenu {
+                padding: 0.625rem 2rem;
+            }
+        }
+
+        .barre__identite {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        .barre__marque {
+            font-size: 1.125rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            line-height: 1.2;
+        }
+
+        .barre__sous-titre {
+            font-family: var(--police-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .interrupteur {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .interrupteur__option {
+            min-block-size: 2.25rem;
+            padding: 0.375rem 0.75rem;
+            border: 2px solid transparent;
+            background-color: transparent;
+            color: var(--encre);
+            font-family: var(--police-grotesk);
+            font-size: 0.875rem;
+            font-weight: 700;
+            line-height: 1.25;
+            cursor: pointer;
+            transition: transform 100ms cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 100ms cubic-bezier(0.4, 0, 0.2, 1),
+                background-color 100ms cubic-bezier(0.4, 0, 0.2, 1),
+                border-color 100ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .interrupteur__option:hover {
+            border-color: var(--encre);
+            background-color: var(--blanc);
+        }
+
+        .interrupteur__option[data-version="sass"][aria-pressed="true"] {
+            border-color: var(--encre);
+            background-color: var(--bleu);
+            color: var(--blanc);
+            box-shadow: var(--ombre-sm);
+        }
+
+        .interrupteur__option[data-version="tailwind"][aria-pressed="true"] {
+            border-color: var(--encre);
+            background-color: var(--vert);
+            color: var(--blanc);
+            box-shadow: var(--ombre-sm);
+        }
+
+        .interrupteur__case {
+            appearance: none;
+            -webkit-appearance: none;
+            box-sizing: border-box;
+            position: relative;
+            flex-shrink: 0;
+            width: 3.5rem;
+            height: 2rem;
+            margin: 0;
+            border: 2px solid var(--encre);
+            background-color: var(--bleu);
+            box-shadow: var(--ombre-sm);
+            cursor: pointer;
+            transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .interrupteur__case:checked {
+            background-color: var(--vert);
+        }
+
+        .interrupteur__case::before {
+            content: "";
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: calc(2rem - 8px);
+            height: calc(2rem - 8px);
+            border: 2px solid var(--encre);
+            background-color: var(--blanc);
+            transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .interrupteur__case:checked::before {
+            transform: translateX(1.5rem);
+        }
+
+        .interrupteur__option:focus-visible,
+        .interrupteur__case:focus-visible {
+            outline: 3px solid var(--bleu);
+            outline-offset: 3px;
+        }
+
+        .visionneuse {
+            flex: 1;
+            min-height: 0;
+            display: flex;
+        }
+
+        .visionneuse__cadre {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            background-color: var(--creme);
+        }
+
+        .visionneuse__cadre[hidden] {
+            display: none;
+        }
+
+        @media (pointer: coarse) {
+            .interrupteur__option {
+                min-block-size: 2.75rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .interrupteur__option,
+            .interrupteur__case,
+            .interrupteur__case::before {
+                transition: none;
+            }
+        }
+
+        @media (forced-colors: active) {
+            .interrupteur__case::before {
+                background-color: CanvasText;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="barre">
+        <div class="barre__contenu">
+            <div class="barre__identite">
+                <span class="barre__marque">Brutaliste</span>
+                <span class="barre__sous-titre">Comparateur</span>
+            </div>
+            <div class="interrupteur" role="group" aria-label="Version du site">
+                <button type="button" class="interrupteur__option" data-version="sass" aria-pressed="true">Sass</button>
+                <label for="version-switch" class="cache">Basculer vers la version Tailwind CSS</label>
+                <input id="version-switch" class="interrupteur__case" type="checkbox" switch>
+                <button type="button" class="interrupteur__option" data-version="tailwind" aria-pressed="false">Tailwind CSS</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="visionneuse">
+        <iframe id="cadre-sass" class="visionneuse__cadre" src="sass/index.html"
+            title="Bibliothèque Brutaliste — Version Sass"></iframe>
+        <iframe id="cadre-tailwind" class="visionneuse__cadre" src="tailwind/index.html"
+            title="Bibliothèque Brutaliste — Version Tailwind CSS" hidden></iframe>
+    </main>
+
+    <p id="statut-version" class="cache" aria-live="polite"></p>
+
+    <script>
+        (() => {
+            const STORAGE_KEY = 'brutaliste-version';
+            const switchInput = document.getElementById('version-switch');
+            const optionButtons = document.querySelectorAll('.interrupteur__option');
+            const statutVersion = document.getElementById('statut-version');
+            const frames = {
+                sass: document.getElementById('cadre-sass'),
+                tailwind: document.getElementById('cadre-tailwind')
+            };
+
+            if (!('switch' in HTMLInputElement.prototype)) {
+                switchInput.setAttribute('role', 'switch');
+            }
+
+            let activeVersion = 'sass';
+
+            function normalizeVersion(value) {
+                return value === 'tailwind' ? 'tailwind' : 'sass';
+            }
+
+            function readInitialVersion() {
+                try {
+                    const params = new URLSearchParams(window.location.search);
+                    const queryVersion = params.get('version');
+                    if (queryVersion === 'sass' || queryVersion === 'tailwind') {
+                        return queryVersion;
+                    }
+                } catch {
+                    // Ignore URL parsing issues
+                }
+
+                try {
+                    const saved = window.localStorage.getItem(STORAGE_KEY);
+                    if (saved === 'sass' || saved === 'tailwind') {
+                        return saved;
+                    }
+                } catch {
+                    // localStorage can be unavailable on file:// or restricted contexts
+                }
+
+                return 'sass';
+            }
+
+            function setVersion(version, { announce = false, syncScroll = true } = {}) {
+                const nextVersion = normalizeVersion(version);
+                const prevVersion = activeVersion;
+                const fromFrame = frames[prevVersion];
+                const toFrame = frames[nextVersion];
+
+                let capturedScrollY = null;
+                if (syncScroll && prevVersion !== nextVersion) {
+                    try {
+                        capturedScrollY = fromFrame.contentWindow ? fromFrame.contentWindow.scrollY : 0;
+                    } catch {
+                        capturedScrollY = null;
+                    }
+                }
+
+                activeVersion = nextVersion;
+
+                frames.sass.hidden = nextVersion !== 'sass';
+                frames.tailwind.hidden = nextVersion !== 'tailwind';
+
+                switchInput.checked = nextVersion === 'tailwind';
+
+                optionButtons.forEach((btn) => {
+                    const isCurrent = btn.dataset.version === nextVersion;
+                    btn.setAttribute('aria-pressed', String(isCurrent));
+                });
+
+                document.title = nextVersion === 'tailwind'
+                    ? 'Brutaliste — Version Tailwind CSS'
+                    : 'Brutaliste — Version Sass';
+
+                if (syncScroll && prevVersion !== nextVersion && capturedScrollY !== null) {
+                    const restoreScroll = () => {
+                        try {
+                            if (toFrame.contentWindow) {
+                                toFrame.contentWindow.scrollTo({ top: capturedScrollY, behavior: 'instant' });
+                            }
+                        } catch {
+                            // Cross-origin or file:// restriction
+                        }
+                    };
+                    restoreScroll();
+                    window.requestAnimationFrame(restoreScroll);
+                }
+
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, nextVersion);
+                } catch {
+                    // Ignore storage failures
+                }
+
+                try {
+                    if (window.location.protocol !== 'file:') {
+                        const url = new URL(window.location.href);
+                        url.searchParams.set('version', nextVersion);
+                        window.history.replaceState(null, '', url);
+                    }
+                } catch {
+                    // Ignore history failures
+                }
+
+                if (announce) {
+                    statutVersion.textContent = nextVersion === 'tailwind'
+                        ? 'Version Tailwind CSS affichée.'
+                        : 'Version Sass affichée.';
+                }
+            }
+
+            function bindCrossLink(frame, targetVersion, selector) {
+                try {
+                    const doc = frame.contentDocument;
+                    if (!doc) return;
+                    const links = doc.querySelectorAll(selector);
+                    links.forEach((link) => {
+                        if (link.dataset.comparateurBound) return;
+                        link.dataset.comparateurBound = 'true';
+                        link.addEventListener('click', (event) => {
+                            event.preventDefault();
+                            setVersion(targetVersion, { announce: true });
+                        });
+                    });
+                } catch {
+                    // Cross-origin or file:// restriction
+                }
+            }
+
+            frames.sass.addEventListener('load', () => {
+                bindCrossLink(frames.sass, 'tailwind', 'a[href*="tailwind"]');
+            });
+
+            frames.tailwind.addEventListener('load', () => {
+                bindCrossLink(frames.tailwind, 'sass', 'a[href*="sass"]');
+            });
+
+            // Handle case where iframes finished loading before listener attachment
+            bindCrossLink(frames.sass, 'tailwind', 'a[href*="tailwind"]');
+            bindCrossLink(frames.tailwind, 'sass', 'a[href*="sass"]');
+
+            switchInput.addEventListener('change', () => {
+                setVersion(switchInput.checked ? 'tailwind' : 'sass', { announce: true });
+            });
+
+            optionButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    setVersion(btn.dataset.version, { announce: true });
+                });
+            });
+
+            setVersion(readInitialVersion(), { announce: false, syncScroll: false });
+        })();
+    </script>
+</body>
+
+</html>
